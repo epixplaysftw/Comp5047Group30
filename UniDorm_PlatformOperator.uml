@@ -4,27 +4,135 @@
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
   <packagedElement xmi:type="uml:Component" xmi:id="_Spl8EMfKEfGN4cdcgdGZyA" name="Platform Operator Subsystem" useCase="_tTcIgMfKEfGN4cdcgdGZyA _wd57kMfZEfGPoPEAwTtagA _-h9sMMfZEfGPoPEAwTtagA _EhwrcMfaEfGPoPEAwTtagA _Ia2c4MfaEfGPoPEAwTtagA _WsUFcMfcEfGPoPEAwTtagA _X5TdAMfcEfGPoPEAwTtagA _Ysl7IMfcEfGPoPEAwTtagA _Zbj58MfcEfGPoPEAwTtagA _bwIkoMfcEfGPoPEAwTtagA _cdYsMMfcEfGPoPEAwTtagA _dWEAoMfcEfGPoPEAwTtagA">
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_tTcIgMfKEfGN4cdcgdGZyA" name="Onboard University" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_tTcIgMfKEfGN4cdcgdGZyA" name="Onboard University" subject="_Spl8EMfKEfGN4cdcgdGZyA">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_DR6YMOs8EfGth8FnijMncA" name="ExtensionPoint1"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_tSrVsMfZEfGPoPEAwTtagA" name="CopyOf_Onboard University_1"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_wd57kMfZEfGPoPEAwTtagA" name="Customise Branding " subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_wd57kMfZEfGPoPEAwTtagA" name="Customise Branding " subject="_Spl8EMfKEfGN4cdcgdGZyA">
+      <extend xmi:type="uml:Extend" xmi:id="_DR5xIOs8EfGth8FnijMncA" extendedCase="_tTcIgMfKEfGN4cdcgdGZyA" extensionLocation="_DR6YMOs8EfGth8FnijMncA"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_-h9sMMfZEfGPoPEAwTtagA" name="Manage Tenant Lifecycle" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_EhwrcMfaEfGPoPEAwTtagA" name="Manage Operator Permissions" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Ia2c4MfaEfGPoPEAwTtagA" name="View Audit Log" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_WsUFcMfcEfGPoPEAwTtagA" name="Monitor Tenant Usage" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_XXizwMfcEfGPoPEAwTtagA" name="CopyOf_Onboard University_7"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_X5TdAMfcEfGPoPEAwTtagA" name="Retrain ML Models" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Ysl7IMfcEfGPoPEAwTtagA" name="Generate Invoices" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Ysl7IMfcEfGPoPEAwTtagA" name="Generate Invoices" subject="_Spl8EMfKEfGN4cdcgdGZyA">
+      <include xmi:type="uml:Include" xmi:id="_10jbMOs7EfGth8FnijMncA" addition="_WsUFcMfcEfGPoPEAwTtagA"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Zbj58MfcEfGPoPEAwTtagA" name="Manage Subscription Plans" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_bwIkoMfcEfGPoPEAwTtagA" name="Manage ML Models" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_cdYsMMfcEfGPoPEAwTtagA" name="Generate Benchmarks" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_dWEAoMfcEfGPoPEAwTtagA" name="Send System Broadcast" subject="_Spl8EMfKEfGN4cdcgdGZyA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Actor" xmi:id="_6Wr8YMfKEfGN4cdcgdGZyA" name="Platform Operator"/>
-  <packagedElement xmi:type="uml:Association" xmi:id="_ECHf4MfLEfGN4cdcgdGZyA" memberEnd="_EChIgMfLEfGN4cdcgdGZyA _ECi9sMfLEfGN4cdcgdGZyA">
-    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ECJ8IMfLEfGN4cdcgdGZyA" source="org.eclipse.papyrus">
-      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ECJ8IcfLEfGN4cdcgdGZyA" key="nature" value="UML_Nature"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_aYvAQOswEfGth8FnijMncA" name="Billing Officer"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_-kTakOswEfGth8FnijMncA" name="ML Engineer"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_rYdbUOsxEfGth8FnijMncA" name="Platform Administrator"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_nJUr8OsyEfGth8FnijMncA" memberEnd="_nJV6EesyEfGth8FnijMncA _nJV6EusyEfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_nJVTAOsyEfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_nJV6EOsyEfGth8FnijMncA" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_EChIgMfLEfGN4cdcgdGZyA" name="onboard university" type="_tTcIgMfKEfGN4cdcgdGZyA" association="_ECHf4MfLEfGN4cdcgdGZyA"/>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_ECi9sMfLEfGN4cdcgdGZyA" name="actor5" type="_6Wr8YMfKEfGN4cdcgdGZyA" association="_ECHf4MfLEfGN4cdcgdGZyA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_nJV6EesyEfGth8FnijMncA" name="manage ml models" type="_bwIkoMfcEfGPoPEAwTtagA" association="_nJUr8OsyEfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_nJV6EusyEfGth8FnijMncA" name="ml engineer" type="_-kTakOswEfGth8FnijMncA" association="_nJUr8OsyEfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ogNmYOsyEfGth8FnijMncA" memberEnd="_ogONcusyEfGth8FnijMncA _ogONc-syEfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ogONcOsyEfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ogONcesyEfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ogONcusyEfGth8FnijMncA" name="retrain ml models" type="_X5TdAMfcEfGPoPEAwTtagA" association="_ogNmYOsyEfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ogONc-syEfGth8FnijMncA" name="ml engineer" type="_-kTakOswEfGth8FnijMncA" association="_ogNmYOsyEfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_QFwNMOszEfGth8FnijMncA" memberEnd="_QFw0QuszEfGth8FnijMncA _QFxbUOszEfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QFw0QOszEfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QFw0QeszEfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_QFw0QuszEfGth8FnijMncA" name="manage subscription plans" type="_Zbj58MfcEfGPoPEAwTtagA" association="_QFwNMOszEfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_QFxbUOszEfGth8FnijMncA" name="billing officer." type="_aYvAQOswEfGth8FnijMncA" association="_QFwNMOszEfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_S4uEEOszEfGth8FnijMncA" memberEnd="_S4urIuszEfGth8FnijMncA _S4urI-szEfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_S4urIOszEfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_S4urIeszEfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_S4urIuszEfGth8FnijMncA" name="monitor tenant usage" type="_WsUFcMfcEfGPoPEAwTtagA" association="_S4uEEOszEfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_S4urI-szEfGth8FnijMncA" type="_QFwNMOszEfGth8FnijMncA" association="_S4uEEOszEfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_aY9iYOszEfGth8FnijMncA" memberEnd="_aY-wguszEfGth8FnijMncA _aY-wg-szEfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_aY-wgOszEfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_aY-wgeszEfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_aY-wguszEfGth8FnijMncA" name="generate invoices" type="_Ysl7IMfcEfGPoPEAwTtagA" association="_aY9iYOszEfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_aY-wg-szEfGth8FnijMncA" name="billing officer." type="_aYvAQOswEfGth8FnijMncA" association="_aY9iYOszEfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_bo6HUOszEfGth8FnijMncA" memberEnd="_bo6uYuszEfGth8FnijMncA _bo6uY-szEfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_bo6uYOszEfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_bo6uYeszEfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bo6uYuszEfGth8FnijMncA" name="generate benchmarks" type="_cdYsMMfcEfGPoPEAwTtagA" association="_bo6HUOszEfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bo6uY-szEfGth8FnijMncA" name="billing officer." type="_aYvAQOswEfGth8FnijMncA" association="_bo6HUOszEfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_iVQ4UOs4EfGth8FnijMncA" memberEnd="_iVRfYus4EfGth8FnijMncA _iVRfY-s4EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_iVRfYOs4EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_iVRfYes4EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_iVRfYus4EfGth8FnijMncA" name="onboard university" type="_tTcIgMfKEfGN4cdcgdGZyA" association="_iVQ4UOs4EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_iVRfY-s4EfGth8FnijMncA" name="platform administrator" type="_rYdbUOsxEfGth8FnijMncA" association="_iVQ4UOs4EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_lsG4UOs4EfGth8FnijMncA" memberEnd="_lsIGces4EfGth8FnijMncA _lsIGcus4EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_lsHfYOs4EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_lsIGcOs4EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_lsIGces4EfGth8FnijMncA" name="manage tenant lifecycle" type="_-h9sMMfZEfGPoPEAwTtagA" association="_lsG4UOs4EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_lsIGcus4EfGth8FnijMncA" name="platform administrator" type="_rYdbUOsxEfGth8FnijMncA" association="_lsG4UOs4EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_olkYwOs4EfGth8FnijMncA" memberEnd="_ollm4us4EfGth8FnijMncA _ollm4-s4EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ollm4Os4EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ollm4es4EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ollm4us4EfGth8FnijMncA" name="manage operator permissions" type="_EhwrcMfaEfGPoPEAwTtagA" association="_olkYwOs4EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ollm4-s4EfGth8FnijMncA" name="platform administrator" type="_rYdbUOsxEfGth8FnijMncA" association="_olkYwOs4EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_txxX4Os4EfGth8FnijMncA" memberEnd="_txx-8us4EfGth8FnijMncA _txx-8-s4EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_txx-8Os4EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_txx-8es4EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_txx-8us4EfGth8FnijMncA" name="customise branding " type="_wd57kMfZEfGPoPEAwTtagA" association="_txxX4Os4EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_txx-8-s4EfGth8FnijMncA" name="platform administrator" type="_rYdbUOsxEfGth8FnijMncA" association="_txxX4Os4EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Gyr3oOs5EfGth8FnijMncA" memberEnd="_Gysesus5EfGth8FnijMncA _Gyses-s5EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_GysesOs5EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_Gyseses5EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Gysesus5EfGth8FnijMncA" name="view audit log" type="_Ia2c4MfaEfGPoPEAwTtagA" association="_Gyr3oOs5EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_Gyses-s5EfGth8FnijMncA" name="platform administrator" type="_rYdbUOsxEfGth8FnijMncA" association="_Gyr3oOs5EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_SKAVMOs5EfGth8FnijMncA" memberEnd="_SKA8Qus5EfGth8FnijMncA _SKA8Q-s5EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_SKA8QOs5EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_SKA8Qes5EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_SKA8Qus5EfGth8FnijMncA" name="send system broadcast" type="_dWEAoMfcEfGPoPEAwTtagA" association="_SKAVMOs5EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_SKA8Q-s5EfGth8FnijMncA" type="_olkYwOs4EfGth8FnijMncA" association="_SKAVMOs5EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_diXUkOs5EfGth8FnijMncA" name="Cloud Infrastructure"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ozd1YOs5EfGth8FnijMncA" memberEnd="_ozfDgus5EfGth8FnijMncA _ozfDg-s5EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ozfDgOs5EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ozfDges5EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ozfDgus5EfGth8FnijMncA" name="manage tenant lifecycle" type="_-h9sMMfZEfGPoPEAwTtagA" association="_ozd1YOs5EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_ozfDg-s5EfGth8FnijMncA" name="cloud infrastructure" type="_diXUkOs5EfGth8FnijMncA" association="_ozd1YOs5EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_qUva4Os5EfGth8FnijMncA" memberEnd="_qUwB8us5EfGth8FnijMncA _qUwB8-s5EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_qUwB8Os5EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_qUwB8es5EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qUwB8us5EfGth8FnijMncA" name="onboard university" type="_tTcIgMfKEfGN4cdcgdGZyA" association="_qUva4Os5EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qUwB8-s5EfGth8FnijMncA" type="_ozd1YOs5EfGth8FnijMncA" association="_qUva4Os5EfGth8FnijMncA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_xv92UOs5EfGth8FnijMncA" name="Enterprise Payment System"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_b5xUMOs7EfGth8FnijMncA" memberEnd="_b5x7Qus7EfGth8FnijMncA _b5x7Q-s7EfGth8FnijMncA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_b5x7QOs7EfGth8FnijMncA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_b5x7Qes7EfGth8FnijMncA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_b5x7Qus7EfGth8FnijMncA" name="generate invoices" type="_Ysl7IMfcEfGPoPEAwTtagA" association="_b5xUMOs7EfGth8FnijMncA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_b5x7Q-s7EfGth8FnijMncA" name="enterprise payment system" type="_xv92UOs5EfGth8FnijMncA" association="_b5xUMOs7EfGth8FnijMncA"/>
   </packagedElement>
 </uml:Model>
