@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_lLd8cOwUEfGP-_jugbHUnQ" name="Execute Automated Room Allocation (covering FR-AO-2">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_lUMaoOwUEfGP-_jugbHUnQ">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_lTAu4OwUEfGP-_jugbHUnQ" name="Activity1" node="_nxV9EOwVEfGP-_jugbHUnQ _8hLCIOwVEfGP-_jugbHUnQ _7JZhcOwWEfGP-_jugbHUnQ _BGkqgOwXEfGP-_jugbHUnQ _SbZBQOwXEfGP-_jugbHUnQ _X482IOwXEfGP-_jugbHUnQ _fSblIOwXEfGP-_jugbHUnQ _6XgVAOwXEfGP-_jugbHUnQ _HHiR8OwYEfGP-_jugbHUnQ _KEl48OwYEfGP-_jugbHUnQ _TjIP8OwYEfGP-_jugbHUnQ _eciCcOwYEfGP-_jugbHUnQ _rhY_4OwYEfGP-_jugbHUnQ _v7XQ0OwYEfGP-_jugbHUnQ _GjRR0OwZEfGP-_jugbHUnQ _EP5kMOwdEfGP-_jugbHUnQ _QKOBIOwdEfGP-_jugbHUnQ _dZ_OEOwdEfGP-_jugbHUnQ _kblBgOwdEfGP-_jugbHUnQ _qaf3AOwdEfGP-_jugbHUnQ _ytfn8OwdEfGP-_jugbHUnQ" group="_n0sogOwUEfGP-_jugbHUnQ _oTUeMOwUEfGP-_jugbHUnQ _on8DUOwUEfGP-_jugbHUnQ">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_qSWr0OwWEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ" target="_8hLCIOwVEfGP-_jugbHUnQ" source="_nxV9EOwVEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-DCBAOwWEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ" target="_7JZhcOwWEfGP-_jugbHUnQ" source="_8hLCIOwVEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_HLvR8OwXEfGP-_jugbHUnQ" target="_BGkqgOwXEfGP-_jugbHUnQ" source="_7JZhcOwWEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_VTxjoOwXEfGP-_jugbHUnQ" target="_SbZBQOwXEfGP-_jugbHUnQ" source="_BGkqgOwXEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_d8GEUOwXEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ" target="_X482IOwXEfGP-_jugbHUnQ" source="_SbZBQOwXEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_j8bPEOwXEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ" target="_fSblIOwXEfGP-_jugbHUnQ" source="_X482IOwXEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_-s5n8OwXEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ" target="_6XgVAOwXEfGP-_jugbHUnQ" source="_fSblIOwXEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_NpBB8OwYEfGP-_jugbHUnQ" name="Yes" inPartition="_on8DUOwUEfGP-_jugbHUnQ" target="_HHiR8OwYEfGP-_jugbHUnQ" source="_6XgVAOwXEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_PUJuEOwYEfGP-_jugbHUnQ" name="No" inPartition="_on8DUOwUEfGP-_jugbHUnQ" target="_KEl48OwYEfGP-_jugbHUnQ" source="_6XgVAOwXEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_bsI-cOwYEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ" target="_GjRR0OwZEfGP-_jugbHUnQ" source="_HHiR8OwYEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_cSJ1kOwYEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ" target="_GjRR0OwZEfGP-_jugbHUnQ" source="_KEl48OwYEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_za8WEOwYEfGP-_jugbHUnQ" name="Yes" inPartition="_n0sogOwUEfGP-_jugbHUnQ" target="_rhY_4OwYEfGP-_jugbHUnQ" source="_eciCcOwYEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_z8sYQOwYEfGP-_jugbHUnQ" name="No" inPartition="_n0sogOwUEfGP-_jugbHUnQ" target="_v7XQ0OwYEfGP-_jugbHUnQ" source="_eciCcOwYEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_8yhJcOwYEfGP-_jugbHUnQ" target="_eciCcOwYEfGP-_jugbHUnQ" source="_TjIP8OwYEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_loJfIOwZEfGP-_jugbHUnQ" target="_TjIP8OwYEfGP-_jugbHUnQ" source="_GjRR0OwZEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_MvjREOwdEfGP-_jugbHUnQ" target="_TjIP8OwYEfGP-_jugbHUnQ" source="_rhY_4OwYEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Sy6hsOwdEfGP-_jugbHUnQ" target="_EP5kMOwdEfGP-_jugbHUnQ" source="_v7XQ0OwYEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_VdqQsOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ" target="_QKOBIOwdEfGP-_jugbHUnQ" source="_EP5kMOwdEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_je7zEOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ" target="_dZ_OEOwdEfGP-_jugbHUnQ" source="_EP5kMOwdEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_oVVhUOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ" target="_kblBgOwdEfGP-_jugbHUnQ" source="_EP5kMOwdEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_t-05YOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ" target="_qaf3AOwdEfGP-_jugbHUnQ" source="_QKOBIOwdEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_udzUYOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ" target="_qaf3AOwdEfGP-_jugbHUnQ" source="_kblBgOwdEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_vFQ9AOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ" target="_qaf3AOwdEfGP-_jugbHUnQ" source="_dZ_OEOwdEfGP-_jugbHUnQ"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_gjp4QOweEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ" target="_ytfn8OwdEfGP-_jugbHUnQ" source="_qaf3AOwdEfGP-_jugbHUnQ"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_n0sogOwUEfGP-_jugbHUnQ" name="Accomodation Officer" node="_8hLCIOwVEfGP-_jugbHUnQ _nxV9EOwVEfGP-_jugbHUnQ _7JZhcOwWEfGP-_jugbHUnQ _eciCcOwYEfGP-_jugbHUnQ _rhY_4OwYEfGP-_jugbHUnQ _v7XQ0OwYEfGP-_jugbHUnQ" edge="_qSWr0OwWEfGP-_jugbHUnQ _-DCBAOwWEfGP-_jugbHUnQ _za8WEOwYEfGP-_jugbHUnQ _z8sYQOwYEfGP-_jugbHUnQ"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_oTUeMOwUEfGP-_jugbHUnQ" name="Accommodation Office Portal" node="_BGkqgOwXEfGP-_jugbHUnQ _TjIP8OwYEfGP-_jugbHUnQ _EP5kMOwdEfGP-_jugbHUnQ _QKOBIOwdEfGP-_jugbHUnQ _dZ_OEOwdEfGP-_jugbHUnQ _kblBgOwdEfGP-_jugbHUnQ _qaf3AOwdEfGP-_jugbHUnQ _ytfn8OwdEfGP-_jugbHUnQ" edge="_VdqQsOwdEfGP-_jugbHUnQ _je7zEOwdEfGP-_jugbHUnQ _oVVhUOwdEfGP-_jugbHUnQ _t-05YOwdEfGP-_jugbHUnQ _udzUYOwdEfGP-_jugbHUnQ _vFQ9AOwdEfGP-_jugbHUnQ _gjp4QOweEfGP-_jugbHUnQ"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_on8DUOwUEfGP-_jugbHUnQ" name="AI Allocation Engine" node="_SbZBQOwXEfGP-_jugbHUnQ _X482IOwXEfGP-_jugbHUnQ _fSblIOwXEfGP-_jugbHUnQ _6XgVAOwXEfGP-_jugbHUnQ _HHiR8OwYEfGP-_jugbHUnQ _KEl48OwYEfGP-_jugbHUnQ _GjRR0OwZEfGP-_jugbHUnQ" edge="_d8GEUOwXEfGP-_jugbHUnQ _j8bPEOwXEfGP-_jugbHUnQ _-s5n8OwXEfGP-_jugbHUnQ _NpBB8OwYEfGP-_jugbHUnQ _PUJuEOwYEfGP-_jugbHUnQ _cSJ1kOwYEfGP-_jugbHUnQ _bsI-cOwYEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_nxV9EOwVEfGP-_jugbHUnQ" name="Start" outgoing="_qSWr0OwWEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_8hLCIOwVEfGP-_jugbHUnQ" name="Select Academic Term, Cohort and Allocation Rules" incoming="_qSWr0OwWEfGP-_jugbHUnQ" outgoing="_-DCBAOwWEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_7JZhcOwWEfGP-_jugbHUnQ" name="Trigger Automated Room Allocation" incoming="_-DCBAOwWEfGP-_jugbHUnQ" outgoing="_HLvR8OwXEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_BGkqgOwXEfGP-_jugbHUnQ" name="Lock Approved Applicant Pool and Vacant Room Inventory" incoming="_HLvR8OwXEfGP-_jugbHUnQ" outgoing="_VTxjoOwXEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_SbZBQOwXEfGP-_jugbHUnQ" name="Fetch Approved Applicant Profiles and Room Attributes" incoming="_VTxjoOwXEfGP-_jugbHUnQ" outgoing="_d8GEUOwXEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_X482IOwXEfGP-_jugbHUnQ" name="Execute Lifestyle Compatibility Clustering" incoming="_d8GEUOwXEfGP-_jugbHUnQ" outgoing="_j8bPEOwXEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_fSblIOwXEfGP-_jugbHUnQ" name="Run Multi-Constraint Room Optimisation" incoming="_j8bPEOwXEfGP-_jugbHUnQ" outgoing="_-s5n8OwXEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_6XgVAOwXEfGP-_jugbHUnQ" name="Unallocated Conflicts?" incoming="_-s5n8OwXEfGP-_jugbHUnQ" outgoing="_NpBB8OwYEfGP-_jugbHUnQ _PUJuEOwYEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_HHiR8OwYEfGP-_jugbHUnQ" name="Generate Exception Report" incoming="_NpBB8OwYEfGP-_jugbHUnQ" outgoing="_bsI-cOwYEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_KEl48OwYEfGP-_jugbHUnQ" name="Compile proposed Matrix" incoming="_PUJuEOwYEfGP-_jugbHUnQ" outgoing="_cSJ1kOwYEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_TjIP8OwYEfGP-_jugbHUnQ" name="Display Proposed Allocations, Compatibility Scores and Alerts" incoming="_loJfIOwZEfGP-_jugbHUnQ _MvjREOwdEfGP-_jugbHUnQ" outgoing="_8yhJcOwYEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_eciCcOwYEfGP-_jugbHUnQ" name="Manual Overide?" incoming="_8yhJcOwYEfGP-_jugbHUnQ" outgoing="_za8WEOwYEfGP-_jugbHUnQ _z8sYQOwYEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_rhY_4OwYEfGP-_jugbHUnQ" name="Drag and Drop/ Lock Specific Assignments" incoming="_za8WEOwYEfGP-_jugbHUnQ" outgoing="_MvjREOwdEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_v7XQ0OwYEfGP-_jugbHUnQ" name="Confirm and Push final offers" incoming="_z8sYQOwYEfGP-_jugbHUnQ" outgoing="_Sy6hsOwdEfGP-_jugbHUnQ" inPartition="_n0sogOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_GjRR0OwZEfGP-_jugbHUnQ" name="MergeNode32" incoming="_cSJ1kOwYEfGP-_jugbHUnQ _bsI-cOwYEfGP-_jugbHUnQ" outgoing="_loJfIOwZEfGP-_jugbHUnQ" inPartition="_on8DUOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:ForkNode" xmi:id="_EP5kMOwdEfGP-_jugbHUnQ" name="ForkNode34" incoming="_Sy6hsOwdEfGP-_jugbHUnQ" outgoing="_VdqQsOwdEfGP-_jugbHUnQ _je7zEOwdEfGP-_jugbHUnQ _oVVhUOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_QKOBIOwdEfGP-_jugbHUnQ" name="Update Room Status" incoming="_VdqQsOwdEfGP-_jugbHUnQ" outgoing="_t-05YOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_dZ_OEOwdEfGP-_jugbHUnQ" name="Trigger Digital Tenancy Contract Gen." incoming="_je7zEOwdEfGP-_jugbHUnQ" outgoing="_vFQ9AOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_kblBgOwdEfGP-_jugbHUnQ" name="Dispatch offer Notif." incoming="_oVVhUOwdEfGP-_jugbHUnQ" outgoing="_udzUYOwdEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:JoinNode" xmi:id="_qaf3AOwdEfGP-_jugbHUnQ" name="JoinNode43" incoming="_t-05YOwdEfGP-_jugbHUnQ _udzUYOwdEfGP-_jugbHUnQ _vFQ9AOwdEfGP-_jugbHUnQ" outgoing="_gjp4QOweEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+    <node xmi:type="uml:FlowFinalNode" xmi:id="_ytfn8OwdEfGP-_jugbHUnQ" name="FlowFinalNode47" incoming="_gjp4QOweEfGP-_jugbHUnQ" inPartition="_oTUeMOwUEfGP-_jugbHUnQ"/>
+  </packagedElement>
+</uml:Model>
