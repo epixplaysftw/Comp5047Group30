@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_qoMDMO7aEfGWr-RpHgEzNA" type="PapyrusUMLComponentDiagram" name="Component Diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_u2AHcO7aEfGWr-RpHgEzNA" type="Component_PackagedElementShape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_u2AugO7aEfGWr-RpHgEzNA" type="Component_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_u2Auge7aEfGWr-RpHgEzNA" type="Component_FloatingNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_u2Augu7aEfGWr-RpHgEzNA" y="15"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_u2Aug-7aEfGWr-RpHgEzNA" type="Component_StructureCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_1dR9cO7aEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_1dR9cu7aEfGWr-RpHgEzNA" type="Component_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_1dR9c-7aEfGWr-RpHgEzNA" type="Component_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_1dR9dO7aEfGWr-RpHgEzNA" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_1dR9de7aEfGWr-RpHgEzNA" type="Component_StructureCompartment_CCN">
+          <children xmi:type="notation:Shape" xmi:id="_Piad0O7cEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN">
+            <children xmi:type="notation:DecorationNode" xmi:id="_Piad0u7cEfGWr-RpHgEzNA" type="Component_NameLabel_CCN"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_PibE4O7cEfGWr-RpHgEzNA" type="Component_FloatingNameLabel_CCN">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_PibE4e7cEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="_PibE4u7cEfGWr-RpHgEzNA" type="Component_StructureCompartment_CCN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="_PibE4-7cEfGWr-RpHgEzNA"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_PibE5O7cEfGWr-RpHgEzNA"/>
+            </children>
+            <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_PiWMYO7cEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Piad0e7cEfGWr-RpHgEzNA" x="14" y="2"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="__9HHcO7cEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN">
+            <children xmi:type="notation:DecorationNode" xmi:id="__9HHcu7cEfGWr-RpHgEzNA" type="Component_NameLabel_CCN"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="__9HHc-7cEfGWr-RpHgEzNA" type="Component_FloatingNameLabel_CCN">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="__9HHdO7cEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:BasicCompartment" xmi:id="__9HHde7cEfGWr-RpHgEzNA" type="Component_StructureCompartment_CCN">
+              <styles xmi:type="notation:TitleStyle" xmi:id="__9HHdu7cEfGWr-RpHgEzNA"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="__9HHd-7cEfGWr-RpHgEzNA"/>
+            </children>
+            <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#__899gO7cEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__9HHce7cEfGWr-RpHgEzNA" x="212" y="20"/>
+          </children>
+          <styles xmi:type="notation:TitleStyle" xmi:id="_1dR9du7aEfGWr-RpHgEzNA"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1dR9d-7aEfGWr-RpHgEzNA"/>
+        </children>
+        <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_1dNsAO7aEfGWr-RpHgEzNA"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1dR9ce7aEfGWr-RpHgEzNA" x="54" y="82" width="541" height="401"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_4uU3cO7aEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN">
+        <children xmi:type="notation:DecorationNode" xmi:id="_4uU3cu7aEfGWr-RpHgEzNA" type="Component_NameLabel_CCN"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_4uU3c-7aEfGWr-RpHgEzNA" type="Component_FloatingNameLabel_CCN">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_4uU3dO7aEfGWr-RpHgEzNA" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_4uU3de7aEfGWr-RpHgEzNA" type="Component_StructureCompartment_CCN">
+          <styles xmi:type="notation:TitleStyle" xmi:id="_4uU3du7aEfGWr-RpHgEzNA"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uU3d-7aEfGWr-RpHgEzNA"/>
+        </children>
+        <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_4uP-8O7aEfGWr-RpHgEzNA"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uU3ce7aEfGWr-RpHgEzNA" x="897" y="82" width="541" height="401"/>
+      </children>
+      <styles xmi:type="notation:TitleStyle" xmi:id="_u2AuhO7aEfGWr-RpHgEzNA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u2Auhe7aEfGWr-RpHgEzNA"/>
+    </children>
+    <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_u172AO7aEfGWr-RpHgEzNA"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u2AHce7aEfGWr-RpHgEzNA" x="40" y="40" width="1461" height="581"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_qoMDMe7aEfGWr-RpHgEzNA" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_qoMDMu7aEfGWr-RpHgEzNA"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_qoMDM-7aEfGWr-RpHgEzNA" diagramKindId="org.eclipse.papyrus.uml.diagram.component.root.package">
+    <owner xmi:type="uml:Model" href="UnidormStudentArchitecture.uml#_qnPA8O7aEfGWr-RpHgEzNA"/>
+  </styles>
+  <element xmi:type="uml:Model" href="UnidormStudentArchitecture.uml#_qnPA8O7aEfGWr-RpHgEzNA"/>
+</notation:Diagram>
