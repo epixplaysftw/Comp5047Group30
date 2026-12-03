@@ -3,9 +3,9 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_QHqakO7JEfGWr-RpHgEzNA">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Activity" xmi:id="_QHai8O7JEfGWr-RpHgEzNA" name="BookFacility" node="_TLUjYO7KEfGWr-RpHgEzNA _X_8wAO7KEfGWr-RpHgEzNA _ZU0RMO7KEfGWr-RpHgEzNA _iKwXIO7KEfGWr-RpHgEzNA _kNY9QO7KEfGWr-RpHgEzNA _rhmKsO7KEfGWr-RpHgEzNA _9kjZ0O7KEfGWr-RpHgEzNA _AVFAsO7LEfGWr-RpHgEzNA _Ic3AIO7LEfGWr-RpHgEzNA _K4xo8O7LEfGWr-RpHgEzNA _O33UsO7LEfGWr-RpHgEzNA _TNQAkO7LEfGWr-RpHgEzNA _VkasQO7LEfGWr-RpHgEzNA _XivaIO7LEfGWr-RpHgEzNA _e5jPoO7LEfGWr-RpHgEzNA _h9W-4O7LEfGWr-RpHgEzNA _lxXcAO7LEfGWr-RpHgEzNA _oIiHsO7LEfGWr-RpHgEzNA _pgEiYO7LEfGWr-RpHgEzNA" group="_ETvEEO7KEfGWr-RpHgEzNA _ItBYgO7KEfGWr-RpHgEzNA">
-    <group xmi:type="uml:ActivityPartition" xmi:id="_ETvEEO7KEfGWr-RpHgEzNA" name="Student" node="_TLUjYO7KEfGWr-RpHgEzNA _X_8wAO7KEfGWr-RpHgEzNA _iKwXIO7KEfGWr-RpHgEzNA _kNY9QO7KEfGWr-RpHgEzNA _Ic3AIO7LEfGWr-RpHgEzNA _K4xo8O7LEfGWr-RpHgEzNA _h9W-4O7LEfGWr-RpHgEzNA"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_ItBYgO7KEfGWr-RpHgEzNA" name="UniDorm Student Subsystem" node="_ZU0RMO7KEfGWr-RpHgEzNA _rhmKsO7KEfGWr-RpHgEzNA _9kjZ0O7KEfGWr-RpHgEzNA _AVFAsO7LEfGWr-RpHgEzNA _O33UsO7LEfGWr-RpHgEzNA _TNQAkO7LEfGWr-RpHgEzNA _VkasQO7LEfGWr-RpHgEzNA _XivaIO7LEfGWr-RpHgEzNA _e5jPoO7LEfGWr-RpHgEzNA _lxXcAO7LEfGWr-RpHgEzNA _oIiHsO7LEfGWr-RpHgEzNA _pgEiYO7LEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_QHai8O7JEfGWr-RpHgEzNA" name="BookFacility" node="_TLUjYO7KEfGWr-RpHgEzNA _X_8wAO7KEfGWr-RpHgEzNA _ZU0RMO7KEfGWr-RpHgEzNA _iKwXIO7KEfGWr-RpHgEzNA _kNY9QO7KEfGWr-RpHgEzNA _rhmKsO7KEfGWr-RpHgEzNA _9kjZ0O7KEfGWr-RpHgEzNA _AVFAsO7LEfGWr-RpHgEzNA _Ic3AIO7LEfGWr-RpHgEzNA _K4xo8O7LEfGWr-RpHgEzNA _O33UsO7LEfGWr-RpHgEzNA _TNQAkO7LEfGWr-RpHgEzNA _VkasQO7LEfGWr-RpHgEzNA _XivaIO7LEfGWr-RpHgEzNA _e5jPoO7LEfGWr-RpHgEzNA _h9W-4O7LEfGWr-RpHgEzNA _lxXcAO7LEfGWr-RpHgEzNA _oIiHsO7LEfGWr-RpHgEzNA _pgEiYO7LEfGWr-RpHgEzNA _8VZCkO7LEfGWr-RpHgEzNA _-W5AQO7LEfGWr-RpHgEzNA _BrbTIO7MEfGWr-RpHgEzNA _JqeNUO7MEfGWr-RpHgEzNA _PylbEO7MEfGWr-RpHgEzNA _QbZHgO7MEfGWr-RpHgEzNA _TsnnsO7MEfGWr-RpHgEzNA _VB5YkO7MEfGWr-RpHgEzNA" group="_ETvEEO7KEfGWr-RpHgEzNA _ItBYgO7KEfGWr-RpHgEzNA">
+    <group xmi:type="uml:ActivityPartition" xmi:id="_ETvEEO7KEfGWr-RpHgEzNA" name="Student" node="_TLUjYO7KEfGWr-RpHgEzNA _X_8wAO7KEfGWr-RpHgEzNA _iKwXIO7KEfGWr-RpHgEzNA _kNY9QO7KEfGWr-RpHgEzNA _Ic3AIO7LEfGWr-RpHgEzNA _K4xo8O7LEfGWr-RpHgEzNA _h9W-4O7LEfGWr-RpHgEzNA _8VZCkO7LEfGWr-RpHgEzNA _-W5AQO7LEfGWr-RpHgEzNA _BrbTIO7MEfGWr-RpHgEzNA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_ItBYgO7KEfGWr-RpHgEzNA" name="UniDorm Student Subsystem" node="_ZU0RMO7KEfGWr-RpHgEzNA _rhmKsO7KEfGWr-RpHgEzNA _9kjZ0O7KEfGWr-RpHgEzNA _AVFAsO7LEfGWr-RpHgEzNA _O33UsO7LEfGWr-RpHgEzNA _TNQAkO7LEfGWr-RpHgEzNA _VkasQO7LEfGWr-RpHgEzNA _XivaIO7LEfGWr-RpHgEzNA _e5jPoO7LEfGWr-RpHgEzNA _lxXcAO7LEfGWr-RpHgEzNA _oIiHsO7LEfGWr-RpHgEzNA _pgEiYO7LEfGWr-RpHgEzNA _JqeNUO7MEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:InitialNode" xmi:id="_TLUjYO7KEfGWr-RpHgEzNA" name="InitialNode3" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_X_8wAO7KEfGWr-RpHgEzNA" name="Select Book Facility" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_ZU0RMO7KEfGWr-RpHgEzNA" name="List Hall Facilities" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
@@ -24,6 +24,22 @@
     <node xmi:type="uml:OpaqueAction" xmi:id="_h9W-4O7LEfGWr-RpHgEzNA" name="View booking confirmation" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:ForkNode" xmi:id="_lxXcAO7LEfGWr-RpHgEzNA" name="" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_oIiHsO7LEfGWr-RpHgEzNA" name="Show booking Confirmation" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_pgEiYO7LEfGWr-RpHgEzNA" name="OpaqueAction21" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_pgEiYO7LEfGWr-RpHgEzNA" name="Send Push Notification" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:JoinNode" xmi:id="_8VZCkO7LEfGWr-RpHgEzNA" name="JoinNode22" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_-W5AQO7LEfGWr-RpHgEzNA" name="Abandon exit" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_BrbTIO7MEfGWr-RpHgEzNA" name="Success Exit" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_JqeNUO7MEfGWr-RpHgEzNA" name="Quota Exit" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_PylbEO7MEfGWr-RpHgEzNA" name="Facility and date">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_PyoeYO7MEfGWr-RpHgEzNA" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_QbZHgO7MEfGWr-RpHgEzNA" name="Slot List">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_QbZukO7MEfGWr-RpHgEzNA" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_TsnnsO7MEfGWr-RpHgEzNA" name="Chose Slot">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_TsoOwO7MEfGWr-RpHgEzNA" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_VB5YkO7MEfGWr-RpHgEzNA" name="Booking Confirmation">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_VB5_oO7MEfGWr-RpHgEzNA" value="1"/>
+    </node>
   </packagedElement>
 </uml:Model>
