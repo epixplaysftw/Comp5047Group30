@@ -3,5 +3,27 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_QHqakO7JEfGWr-RpHgEzNA">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Activity" xmi:id="_QHai8O7JEfGWr-RpHgEzNA" name="BookFacility"/>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_QHai8O7JEfGWr-RpHgEzNA" name="BookFacility" node="_TLUjYO7KEfGWr-RpHgEzNA _X_8wAO7KEfGWr-RpHgEzNA _ZU0RMO7KEfGWr-RpHgEzNA _iKwXIO7KEfGWr-RpHgEzNA _kNY9QO7KEfGWr-RpHgEzNA _rhmKsO7KEfGWr-RpHgEzNA _9kjZ0O7KEfGWr-RpHgEzNA _AVFAsO7LEfGWr-RpHgEzNA _Ic3AIO7LEfGWr-RpHgEzNA _K4xo8O7LEfGWr-RpHgEzNA _O33UsO7LEfGWr-RpHgEzNA _TNQAkO7LEfGWr-RpHgEzNA _VkasQO7LEfGWr-RpHgEzNA _XivaIO7LEfGWr-RpHgEzNA _e5jPoO7LEfGWr-RpHgEzNA _h9W-4O7LEfGWr-RpHgEzNA _lxXcAO7LEfGWr-RpHgEzNA _oIiHsO7LEfGWr-RpHgEzNA _pgEiYO7LEfGWr-RpHgEzNA" group="_ETvEEO7KEfGWr-RpHgEzNA _ItBYgO7KEfGWr-RpHgEzNA">
+    <group xmi:type="uml:ActivityPartition" xmi:id="_ETvEEO7KEfGWr-RpHgEzNA" name="Student" node="_TLUjYO7KEfGWr-RpHgEzNA _X_8wAO7KEfGWr-RpHgEzNA _iKwXIO7KEfGWr-RpHgEzNA _kNY9QO7KEfGWr-RpHgEzNA _Ic3AIO7LEfGWr-RpHgEzNA _K4xo8O7LEfGWr-RpHgEzNA _h9W-4O7LEfGWr-RpHgEzNA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_ItBYgO7KEfGWr-RpHgEzNA" name="UniDorm Student Subsystem" node="_ZU0RMO7KEfGWr-RpHgEzNA _rhmKsO7KEfGWr-RpHgEzNA _9kjZ0O7KEfGWr-RpHgEzNA _AVFAsO7LEfGWr-RpHgEzNA _O33UsO7LEfGWr-RpHgEzNA _TNQAkO7LEfGWr-RpHgEzNA _VkasQO7LEfGWr-RpHgEzNA _XivaIO7LEfGWr-RpHgEzNA _e5jPoO7LEfGWr-RpHgEzNA _lxXcAO7LEfGWr-RpHgEzNA _oIiHsO7LEfGWr-RpHgEzNA _pgEiYO7LEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_TLUjYO7KEfGWr-RpHgEzNA" name="InitialNode3" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_X_8wAO7KEfGWr-RpHgEzNA" name="Select Book Facility" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_ZU0RMO7KEfGWr-RpHgEzNA" name="List Hall Facilities" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:MergeNode" xmi:id="_iKwXIO7KEfGWr-RpHgEzNA" name="MergeNode6" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_kNY9QO7KEfGWr-RpHgEzNA" name="Select Facility and Date" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_rhmKsO7KEfGWr-RpHgEzNA" name="Show slot availability" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_9kjZ0O7KEfGWr-RpHgEzNA" name="" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_AVFAsO7LEfGWr-RpHgEzNA" name="Display no slots message" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_Ic3AIO7LEfGWr-RpHgEzNA" name="" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_K4xo8O7LEfGWr-RpHgEzNA" name="select slot" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_O33UsO7LEfGWr-RpHgEzNA" name="Check slot and quota" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_TNQAkO7LEfGWr-RpHgEzNA" name="DecisionNode14" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_VkasQO7LEfGWr-RpHgEzNA" name="display Slot taken message" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_XivaIO7LEfGWr-RpHgEzNA" name="Display Quota message" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_e5jPoO7LEfGWr-RpHgEzNA" name="Reserve slot and record booking" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_h9W-4O7LEfGWr-RpHgEzNA" name="View booking confirmation" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:ForkNode" xmi:id="_lxXcAO7LEfGWr-RpHgEzNA" name="" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_oIiHsO7LEfGWr-RpHgEzNA" name="Show booking Confirmation" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_pgEiYO7LEfGWr-RpHgEzNA" name="OpaqueAction21" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
+  </packagedElement>
 </uml:Model>

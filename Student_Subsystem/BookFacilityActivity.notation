@@ -19,10 +19,205 @@
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_P-7JEfGWr-RpHgEzNA"/>
     </children>
     <children xmi:type="notation:BasicCompartment" xmi:id="_QHc_QO7JEfGWr-RpHgEzNA" type="Activity_ActivityNodeCompartment">
+      <children xmi:type="notation:Shape" xmi:id="_ETxgUO7KEfGWr-RpHgEzNA" type="ActivityPartition_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_ETxgUu7KEfGWr-RpHgEzNA" type="ActivityPartition_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_ETxgU-7KEfGWr-RpHgEzNA" type="ActivityPartition_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_ETxgVO7KEfGWr-RpHgEzNA" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_ETxgVe7KEfGWr-RpHgEzNA" type="ActivityPartition_ActivityNodeCompartment">
+          <children xmi:type="notation:Shape" xmi:id="_TLaC8O7KEfGWr-RpHgEzNA" type="InitialNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_TLaC8u7KEfGWr-RpHgEzNA" type="InitialNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_TLaC8-7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_TLaC9O7KEfGWr-RpHgEzNA" type="InitialNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_TLaC9e7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:InitialNode" href="BookFacilityActivity.uml#_TLUjYO7KEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TLaC8e7KEfGWr-RpHgEzNA" x="34" y="19"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_X_-lMO7KEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_X_-lMu7KEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_X_-lM-7KEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_X_-lNO7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_X_8wAO7KEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YACPkO7KEfGWr-RpHgEzNA" x="14" y="79"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_iK2dwO7KEfGWr-RpHgEzNA" type="MergeNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_iK3E0O7KEfGWr-RpHgEzNA" type="MergeNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_iK3E0e7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_iK3E0u7KEfGWr-RpHgEzNA" type="MergeNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_iK3E0-7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:MergeNode" href="BookFacilityActivity.uml#_iKwXIO7KEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_iK2dwe7KEfGWr-RpHgEzNA" x="54" y="139"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_kNcAkO7KEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_kNcnoO7KEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_kNcnoe7KEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_kNcnou7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_kNY9QO7KEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kNcno-7KEfGWr-RpHgEzNA" x="14" y="179"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_IdOMgO7LEfGWr-RpHgEzNA" type="DecisionNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_IdOMgu7LEfGWr-RpHgEzNA" type="DecisionNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_IdOMg-7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_IdOMhO7LEfGWr-RpHgEzNA" type="DecisionNode_DecisionInputLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_IdOMhe7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_IdOMhu7LEfGWr-RpHgEzNA" type="DecisionNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_IdOMh-7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:DecisionNode" href="BookFacilityActivity.uml#_Ic3AIO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_IdOMge7LEfGWr-RpHgEzNA" x="74" y="239"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_K45kwO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_K46L0O7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_K46L0e7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_K46L0u7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_K4xo8O7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_K46L0-7LEfGWr-RpHgEzNA" x="71" y="312"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_h9ilEO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_h9ilEu7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_h9jMIO7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_h9jMIe7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_h9W-4O7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_h9jMIu7LEfGWr-RpHgEzNA" x="50" y="499"/>
+          </children>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ETxgVu7KEfGWr-RpHgEzNA"/>
+        </children>
+        <element xmi:type="uml:ActivityPartition" href="BookFacilityActivity.uml#_ETvEEO7KEfGWr-RpHgEzNA"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ETxgUe7KEfGWr-RpHgEzNA" x="35" y="8" width="301" height="861"/>
+      </children>
+      <children xmi:type="notation:Shape" xmi:id="_ItEb0O7KEfGWr-RpHgEzNA" type="ActivityPartition_Shape">
+        <children xmi:type="notation:DecorationNode" xmi:id="_ItEb0u7KEfGWr-RpHgEzNA" type="ActivityPartition_NameLabel"/>
+        <children xmi:type="notation:DecorationNode" xmi:id="_ItEb0-7KEfGWr-RpHgEzNA" type="ActivityPartition_FloatingNameLabel">
+          <layoutConstraint xmi:type="notation:Location" xmi:id="_ItEb1O7KEfGWr-RpHgEzNA" y="15"/>
+        </children>
+        <children xmi:type="notation:BasicCompartment" xmi:id="_ItEb1e7KEfGWr-RpHgEzNA" type="ActivityPartition_ActivityNodeCompartment">
+          <children xmi:type="notation:Shape" xmi:id="_ZU2GYO7KEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_ZU2GYu7KEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_ZU2GY-7KEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ZU2GZO7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_ZU0RMO7KEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZU2GZe7KEfGWr-RpHgEzNA" x="94" y="59"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_rhp1EO7KEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_rhp1Eu7KEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_rhp1E-7KEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_rhp1FO7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_rhmKsO7KEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rhp1Fe7KEfGWr-RpHgEzNA" x="94" y="139"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_9kr8sO7KEfGWr-RpHgEzNA" type="DecisionNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_9kr8su7KEfGWr-RpHgEzNA" type="DecisionNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_9kr8s-7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_9kr8tO7KEfGWr-RpHgEzNA" type="DecisionNode_DecisionInputLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_9kr8te7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_9kr8tu7KEfGWr-RpHgEzNA" type="DecisionNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_9kr8t-7KEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:DecisionNode" href="BookFacilityActivity.uml#_9kjZ0O7KEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_9kr8se7KEfGWr-RpHgEzNA" x="134" y="199"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_AVMVcO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_AVMVcu7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_AVMVc-7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_AVMVdO7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_AVFAsO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_AVMVde7LEfGWr-RpHgEzNA" x="134" y="259"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_O36_EO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_O36_Eu7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_O36_E-7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_O36_FO7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_O33UsO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O36_Fe7LEfGWr-RpHgEzNA" x="110" y="322"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_TNa_sO7LEfGWr-RpHgEzNA" type="DecisionNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_TNbmwO7LEfGWr-RpHgEzNA" type="DecisionNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_TNbmwe7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_TNbmwu7LEfGWr-RpHgEzNA" type="DecisionNode_DecisionInputLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_TNbmw-7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_TNbmxO7LEfGWr-RpHgEzNA" type="DecisionNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_TNbmxe7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:DecisionNode" href="BookFacilityActivity.uml#_TNQAkO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TNa_se7LEfGWr-RpHgEzNA" x="114" y="379"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_Vkj2MO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_Vkj2Mu7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_Vkj2M-7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Vkj2NO7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_VkasQO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vkj2Ne7LEfGWr-RpHgEzNA" x="54" y="419"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_Xi1gwO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_Xi1gwu7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_Xi1gw-7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_Xi1gxO7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_XivaIO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xi1gxe7LEfGWr-RpHgEzNA" x="74" y="479"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_e5tAoO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_e5tAou7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_e5tAo-7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_e5tApO7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_e5jPoO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_e5tApe7LEfGWr-RpHgEzNA" x="76" y="566"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_lxibIO7LEfGWr-RpHgEzNA" type="ForkNode_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_lxibIu7LEfGWr-RpHgEzNA" type="ForkNode_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lxibI-7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <children xmi:type="notation:DecorationNode" xmi:id="_lxibJO7LEfGWr-RpHgEzNA" type="ForkNode_StereotypeLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_lxibJe7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:ForkNode" href="BookFacilityActivity.uml#_lxXcAO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_lxibIe7LEfGWr-RpHgEzNA" x="137" y="646"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_oIsfwO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_oIsfwu7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_oIsfw-7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_oIsfxO7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_oIiHsO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oIsfxe7LEfGWr-RpHgEzNA" x="66" y="722"/>
+          </children>
+          <children xmi:type="notation:Shape" xmi:id="_pgNsUO7LEfGWr-RpHgEzNA" type="OpaqueAction_Shape">
+            <children xmi:type="notation:DecorationNode" xmi:id="_pgOTYO7LEfGWr-RpHgEzNA" type="OpaqueAction_NameLabel"/>
+            <children xmi:type="notation:DecorationNode" xmi:id="_pgOTYe7LEfGWr-RpHgEzNA" type="OpaqueAction_FloatingNameLabel">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_pgOTYu7LEfGWr-RpHgEzNA" y="15"/>
+            </children>
+            <element xmi:type="uml:OpaqueAction" href="BookFacilityActivity.uml#_pgEiYO7LEfGWr-RpHgEzNA"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pgOTY-7LEfGWr-RpHgEzNA" x="88" y="816"/>
+          </children>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ItEb1u7KEfGWr-RpHgEzNA"/>
+        </children>
+        <element xmi:type="uml:ActivityPartition" href="BookFacilityActivity.uml#_ItBYgO7KEfGWr-RpHgEzNA"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ItEb0e7KEfGWr-RpHgEzNA" x="715" y="28" width="281" height="1021"/>
+      </children>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_Qe7JEfGWr-RpHgEzNA"/>
     </children>
     <element xmi:type="uml:Activity" href="BookFacilityActivity.uml#_QHai8O7JEfGWr-RpHgEzNA"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_Qu7JEfGWr-RpHgEzNA"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_Qu7JEfGWr-RpHgEzNA" width="1141"/>
   </children>
   <styles xmi:type="notation:StringValueStyle" xmi:id="_QHc_Q-7JEfGWr-RpHgEzNA" name="diagram_compatibility_version" stringValue="1.4.0"/>
   <styles xmi:type="notation:DiagramStyle" xmi:id="_QHc_RO7JEfGWr-RpHgEzNA"/>
