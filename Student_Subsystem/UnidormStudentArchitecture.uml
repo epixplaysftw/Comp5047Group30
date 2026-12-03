@@ -6,6 +6,35 @@
   <packagedElement xmi:type="uml:Component" xmi:id="_u172AO7aEfGWr-RpHgEzNA" name="UniDorm Student Subsystem">
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_9oET8O7iEfGWr-RpHgEzNA" name="Authenticate"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_O3OuoO7jEfGWr-RpHgEzNA" name="CheckPermission"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_HR3YYO7mEfGWr-RpHgEzNA" name="ManageProfile"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_G1wrMO7mEfGWr-RpHgEzNA" name="KeyAccess"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_EpbWgO7mEfGWr-RpHgEzNA" name="VisitorPass"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_E_rTUO7mEfGWr-RpHgEzNA" name="VerifiyVisitorPasss"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_FSEq4O7mEfGWr-RpHgEzNA" name="Amenity Request"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_FkOK0O7mEfGWr-RpHgEzNA" name="CreateTicket"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_EP3nAO7mEfGWr-RpHgEzNA" name="TrackTicket"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_qG8rcO7nEfGWr-RpHgEzNA" name="TicketFeedback"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_qyMA0O7nEfGWr-RpHgEzNA" name="ManageContract"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_rMwc8O7nEfGWr-RpHgEzNA" name="ClassifyFault"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_rn5g0O7nEfGWr-RpHgEzNA" name="MediaStorage"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_sAj4cO7nEfGWr-RpHgEzNA" name="ParcelPickup"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_sYP_sO7nEfGWr-RpHgEzNA" name="Parcel History"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_suWLgO7nEfGWr-RpHgEzNA" name="ParcelIntake"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_tJ-XkO7nEfGWr-RpHgEzNA" name="ViewAvailability"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_tc6hsO7nEfGWr-RpHgEzNA" name="BookFacility"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_uBxiQO7nEfGWr-RpHgEzNA" name="LaundryStatus"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_uY0wUO7nEfGWr-RpHgEzNA" name="LaundryCycle"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_LKhkoO7pEfGWr-RpHgEzNA" name="EmergencyAlerts"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_KhDJ0O7pEfGWr-RpHgEzNA" name="WardenChat"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_L5aq8O7pEfGWr-RpHgEzNA" name="MoveOut"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_NAJCcO7pEfGWr-RpHgEzNA" name="SendNotification"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_LczAYO7pEfGWr-RpHgEzNA" name="DepositAdjudication"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_GdOIAO7pEfGWr-RpHgEzNA" name="UtilityMetrics"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_MLD0kO7pEfGWr-RpHgEzNA" name="PaymentSchedule"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_J_lbgO7pEfGWr-RpHgEzNA" name="AskAssistant"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_MheJcO7pEfGWr-RpHgEzNA" name="MakePayment"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_Kze9oO7pEfGWr-RpHgEzNA" name="MoveInInventory"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_s4tWgO7pEfGWr-RpHgEzNA" name="RecievePush"/>
     <packagedElement xmi:type="uml:Component" xmi:id="_1dNsAO7aEfGWr-RpHgEzNA" name="Student Mobile App">
       <packagedElement xmi:type="uml:Component" xmi:id="_PiWMYO7cEfGWr-RpHgEzNA" name="Student App UI"/>
       <packagedElement xmi:type="uml:Component" xmi:id="__899gO7cEfGWr-RpHgEzNA" name="Authentication Client"/>
@@ -41,11 +70,4 @@
       <packagedElement xmi:type="uml:Component" xmi:id="_DnNIsO7fEfGWr-RpHgEzNA" name="Notification Manager"/>
     </packagedElement>
   </packagedElement>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_EP3nAO7mEfGWr-RpHgEzNA" name="Interface3"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_EpbWgO7mEfGWr-RpHgEzNA" name="Interface4"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_E_rTUO7mEfGWr-RpHgEzNA" name="Interface5"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_FSEq4O7mEfGWr-RpHgEzNA" name="Interface6"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_FkOK0O7mEfGWr-RpHgEzNA" name="Interface7"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_G1wrMO7mEfGWr-RpHgEzNA" name="Interface8"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_HR3YYO7mEfGWr-RpHgEzNA" name="Interface9"/>
 </uml:Model>
