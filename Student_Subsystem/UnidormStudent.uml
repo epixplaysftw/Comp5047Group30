@@ -3,5 +3,42 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_sMCdYO6fEfGf5_KhzeS4qQ">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Component" xmi:id="_OLUiIO6nEfGf5_KhzeS4qQ" name="Unidorm student subsystem"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_OLUiIO6nEfGf5_KhzeS4qQ" name="Unidorm student subsystem" useCase="_xdSMMO6tEfGF1taTo4dOwg _McERYO6vEfGF1taTo4dOwg _QZbe0O6vEfGF1taTo4dOwg _X8fnoO6vEfGF1taTo4dOwg _bG_NsO6vEfGF1taTo4dOwg _c1v1kO6vEfGF1taTo4dOwg _e6pFgO6vEfGF1taTo4dOwg _hspTEO6vEfGF1taTo4dOwg _lZKoIO6vEfGF1taTo4dOwg _m3wtEO6vEfGF1taTo4dOwg _n5OKEO6vEfGF1taTo4dOwg _pqtV0O6vEfGF1taTo4dOwg _qz-rAO6vEfGF1taTo4dOwg _CrSeYO6wEfGF1taTo4dOwg _H09G4O6wEfGF1taTo4dOwg _KhjQAO6wEfGF1taTo4dOwg _MC0OcO6wEfGF1taTo4dOwg _Nf1mEO6wEfGF1taTo4dOwg _WayH0O6wEfGF1taTo4dOwg _Yie0IO6wEfGF1taTo4dOwg _ZhvRsO6wEfGF1taTo4dOwg _a8sMwO6wEfGF1taTo4dOwg _cFm8oO6wEfGF1taTo4dOwg _dZhbkO6wEfGF1taTo4dOwg">
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_xdSMMO6tEfGF1taTo4dOwg" name="log in via SSO" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_McERYO6vEfGF1taTo4dOwg" name="manage lifestyle profile" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_QZbe0O6vEfGF1taTo4dOwg" name="sign tenancy contract" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_X8fnoO6vEfGF1taTo4dOwg" name="unlock door" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_bG_NsO6vEfGF1taTo4dOwg" name="register visitor pass" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_c1v1kO6vEfGF1taTo4dOwg" name="request temporary amenity" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_e6pFgO6vEfGF1taTo4dOwg" name="report maintenance issye" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_hspTEO6vEfGF1taTo4dOwg" name="track maintenance ticket" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_lZKoIO6vEfGF1taTo4dOwg" name="rate repair" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_m3wtEO6vEfGF1taTo4dOwg" name="collect parcel" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_n5OKEO6vEfGF1taTo4dOwg" name="view parcel history" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_pqtV0O6vEfGF1taTo4dOwg" name="book facility" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_qz-rAO6vEfGF1taTo4dOwg" name="use laundry " subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_CrSeYO6wEfGF1taTo4dOwg" name="view eco dashboard" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_H09G4O6wEfGF1taTo4dOwg" name="ask virtual assistant" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_KhjQAO6wEfGF1taTo4dOwg" name="chat with warden" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_MC0OcO6wEfGF1taTo4dOwg" name="recieve emergency broadcast" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Nf1mEO6wEfGF1taTo4dOwg" name="mark safe at fire drill" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_WayH0O6wEfGF1taTo4dOwg" name="complete move in inventory" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Yie0IO6wEfGF1taTo4dOwg" name="schedule move out" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZhvRsO6wEfGF1taTo4dOwg" name="view deposit deductions" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_a8sMwO6wEfGF1taTo4dOwg" name="dispute charge" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_cFm8oO6wEfGF1taTo4dOwg" name="view payment schedule" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_dZhbkO6wEfGF1taTo4dOwg" name="make payment" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_-qffQO6rEfGF1taTo4dOwg" name="Student"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_TMp7wO6sEfGF1taTo4dOwg" name="UniversitySSOprovider"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_TgrD8O6sEfGF1taTo4dOwg" name="PaymentGateway"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_stpCsO6sEfGF1taTo4dOwg" name="Warden"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_w1Lf0O6sEfGF1taTo4dOwg" name="AccomodationOffice"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_oaqNwO6wEfGF1taTo4dOwg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_AO6tIO6xEfGF1taTo4dOwg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_QicmAO6xEfGF1taTo4dOwg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_R9luUO6xEfGF1taTo4dOwg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_TYEvUO6xEfGF1taTo4dOwg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_UxsNoO6xEfGF1taTo4dOwg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Y81_cO6xEfGF1taTo4dOwg"/>
 </uml:Model>
