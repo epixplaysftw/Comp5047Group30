@@ -8,12 +8,12 @@
     <edge xmi:type="uml:ControlFlow" xmi:id="_UztWIO7NEfGWr-RpHgEzNA" target="_ZU0RMO7KEfGWr-RpHgEzNA" source="_X_8wAO7KEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_ktpDQO7NEfGWr-RpHgEzNA" target="_iKwXIO7KEfGWr-RpHgEzNA" source="_ZU0RMO7KEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_txUDMO7NEfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA" target="_kNY9QO7KEfGWr-RpHgEzNA" source="_iKwXIO7KEfGWr-RpHgEzNA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_4MzKoO7NEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_AVFAsO7LEfGWr-RpHgEzNA" source="_9kjZ0O7KEfGWr-RpHgEzNA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_4MzKoO7NEfGWr-RpHgEzNA" name="No free slots" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_AVFAsO7LEfGWr-RpHgEzNA" source="_9kjZ0O7KEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_aFJlIO7OEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_9kjZ0O7KEfGWr-RpHgEzNA" source="_rhmKsO7KEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_bP7gwO7PEfGWr-RpHgEzNA" target="_iKwXIO7KEfGWr-RpHgEzNA" source="_AVFAsO7LEfGWr-RpHgEzNA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_j594sO7PEfGWr-RpHgEzNA" target="_Ic3AIO7LEfGWr-RpHgEzNA" source="_9kjZ0O7KEfGWr-RpHgEzNA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_j594sO7PEfGWr-RpHgEzNA" name="student leaves" target="_Ic3AIO7LEfGWr-RpHgEzNA" source="_9kjZ0O7KEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_zP9yUO7PEfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA" target="_-W5AQO7LEfGWr-RpHgEzNA" source="_Ic3AIO7LEfGWr-RpHgEzNA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_6DtXAO7PEfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA" target="_K4xo8O7LEfGWr-RpHgEzNA" source="_Ic3AIO7LEfGWr-RpHgEzNA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_6DtXAO7PEfGWr-RpHgEzNA" name="Student picks slot" inPartition="_ETvEEO7KEfGWr-RpHgEzNA" target="_K4xo8O7LEfGWr-RpHgEzNA" source="_Ic3AIO7LEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ObjectFlow" xmi:id="_8Z1g4O7PEfGWr-RpHgEzNA" target="_TsnnsO7MEfGWr-RpHgEzNA" source="_8Z3WEO7PEfGWr-RpHgEzNA">
       <guard xmi:type="uml:LiteralBoolean" xmi:id="_8aDjUO7PEfGWr-RpHgEzNA" value="true"/>
       <weight xmi:type="uml:LiteralInteger" xmi:id="_8aDjUe7PEfGWr-RpHgEzNA" value="1"/>
@@ -23,11 +23,11 @@
       <weight xmi:type="uml:LiteralInteger" xmi:id="__7xWke7PEfGWr-RpHgEzNA" value="1"/>
     </edge>
     <edge xmi:type="uml:ControlFlow" xmi:id="_D5vA8O7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_TNQAkO7LEfGWr-RpHgEzNA" source="_O33UsO7LEfGWr-RpHgEzNA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_Hq2iIO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_VkasQO7LEfGWr-RpHgEzNA" source="_TNQAkO7LEfGWr-RpHgEzNA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Hq2iIO7QEfGWr-RpHgEzNA" name="Slot Taken" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_VkasQO7LEfGWr-RpHgEzNA" source="_TNQAkO7LEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_MfmqkO7QEfGWr-RpHgEzNA" target="_iKwXIO7KEfGWr-RpHgEzNA" source="_VkasQO7LEfGWr-RpHgEzNA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_RZOE4O7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_XivaIO7LEfGWr-RpHgEzNA" source="_TNQAkO7LEfGWr-RpHgEzNA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_RZOE4O7QEfGWr-RpHgEzNA" name="Quota Exceeded" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_XivaIO7LEfGWr-RpHgEzNA" source="_TNQAkO7LEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_Wts2QO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_JqeNUO7MEfGWr-RpHgEzNA" source="_XivaIO7LEfGWr-RpHgEzNA"/>
-    <edge xmi:type="uml:ControlFlow" xmi:id="_gfF30O7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_e5jPoO7LEfGWr-RpHgEzNA" source="_TNQAkO7LEfGWr-RpHgEzNA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_gfF30O7QEfGWr-RpHgEzNA" name="Slot free and within quota" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_e5jPoO7LEfGWr-RpHgEzNA" source="_TNQAkO7LEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_j0qsgO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_lxXcAO7LEfGWr-RpHgEzNA" source="_e5jPoO7LEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_nprPMO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_oIiHsO7LEfGWr-RpHgEzNA" source="_lxXcAO7LEfGWr-RpHgEzNA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_rw6xYO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA" target="_pgEiYO7LEfGWr-RpHgEzNA" source="_lxXcAO7LEfGWr-RpHgEzNA"/>
@@ -65,15 +65,15 @@
     <node xmi:type="uml:OpaqueAction" xmi:id="_ZU0RMO7KEfGWr-RpHgEzNA" name="List Hall Facilities" incoming="_UztWIO7NEfGWr-RpHgEzNA" outgoing="_ktpDQO7NEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:MergeNode" xmi:id="_iKwXIO7KEfGWr-RpHgEzNA" name="" incoming="_ktpDQO7NEfGWr-RpHgEzNA _bP7gwO7PEfGWr-RpHgEzNA _MfmqkO7QEfGWr-RpHgEzNA" outgoing="_txUDMO7NEfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_kNY9QO7KEfGWr-RpHgEzNA" name="Select Facility and Date" incoming="_txUDMO7NEfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA">
-      <outputValue xmi:type="uml:OutputPin" xmi:id="_PKPPYO7REfGWr-RpHgEzNA" name="OutputPin1" outgoing="_PKNaMO7REfGWr-RpHgEzNA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_PKPPYO7REfGWr-RpHgEzNA" name="" outgoing="_PKNaMO7REfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="_PKP2cO7REfGWr-RpHgEzNA" value="1"/>
       </outputValue>
     </node>
     <node xmi:type="uml:OpaqueAction" xmi:id="_rhmKsO7KEfGWr-RpHgEzNA" name="Show slot availability" outgoing="_aFJlIO7OEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA">
-      <inputValue xmi:type="uml:InputPin" xmi:id="_QKxfUO7REfGWr-RpHgEzNA" name="InputPin1" incoming="_QKvqIO7REfGWr-RpHgEzNA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_QKxfUO7REfGWr-RpHgEzNA" name="" incoming="_QKvqIO7REfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="_QKyGYO7REfGWr-RpHgEzNA" value="1"/>
       </inputValue>
-      <outputValue xmi:type="uml:OutputPin" xmi:id="_XlinwO7REfGWr-RpHgEzNA" name="OutputPin2" outgoing="_XlgykO7REfGWr-RpHgEzNA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_XlinwO7REfGWr-RpHgEzNA" name="" outgoing="_XlgykO7REfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="_Xlj14O7REfGWr-RpHgEzNA" value="1"/>
       </outputValue>
     </node>
@@ -81,15 +81,15 @@
     <node xmi:type="uml:OpaqueAction" xmi:id="_AVFAsO7LEfGWr-RpHgEzNA" name="Display no slots message" incoming="_4MzKoO7NEfGWr-RpHgEzNA" outgoing="_bP7gwO7PEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:DecisionNode" xmi:id="_Ic3AIO7LEfGWr-RpHgEzNA" name="" incoming="_j594sO7PEfGWr-RpHgEzNA" outgoing="_zP9yUO7PEfGWr-RpHgEzNA _6DtXAO7PEfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_K4xo8O7LEfGWr-RpHgEzNA" name="select slot" incoming="_6DtXAO7PEfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA">
-      <inputValue xmi:type="uml:InputPin" xmi:id="_a-_P0O7REfGWr-RpHgEzNA" name="InputPin2" incoming="_a-9aoO7REfGWr-RpHgEzNA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_a-_P0O7REfGWr-RpHgEzNA" name="" incoming="_a-9aoO7REfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="_a-_24O7REfGWr-RpHgEzNA" value="1"/>
       </inputValue>
-      <outputValue xmi:type="uml:OutputPin" xmi:id="_8Z3WEO7PEfGWr-RpHgEzNA" name="OutputPin1" outgoing="_8Z1g4O7PEfGWr-RpHgEzNA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_8Z3WEO7PEfGWr-RpHgEzNA" name="" outgoing="_8Z1g4O7PEfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="_8Z39IO7PEfGWr-RpHgEzNA" value="1"/>
       </outputValue>
     </node>
     <node xmi:type="uml:OpaqueAction" xmi:id="_O33UsO7LEfGWr-RpHgEzNA" name="Check slot and quota" outgoing="_D5vA8O7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA">
-      <inputValue xmi:type="uml:InputPin" xmi:id="__7kiQO7PEfGWr-RpHgEzNA" name="InputPin1" incoming="__7itEO7PEfGWr-RpHgEzNA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="__7kiQO7PEfGWr-RpHgEzNA" name="" incoming="__7itEO7PEfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="__7lJUO7PEfGWr-RpHgEzNA" value="1"/>
       </inputValue>
     </node>
@@ -98,13 +98,13 @@
     <node xmi:type="uml:OpaqueAction" xmi:id="_XivaIO7LEfGWr-RpHgEzNA" name="Display Quota message" incoming="_RZOE4O7QEfGWr-RpHgEzNA" outgoing="_Wts2QO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_e5jPoO7LEfGWr-RpHgEzNA" name="Reserve slot and record booking" incoming="_gfF30O7QEfGWr-RpHgEzNA" outgoing="_j0qsgO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_h9W-4O7LEfGWr-RpHgEzNA" name="View booking confirmation" outgoing="_CjaRwO7REfGWr-RpHgEzNA" inPartition="_ETvEEO7KEfGWr-RpHgEzNA">
-      <inputValue xmi:type="uml:InputPin" xmi:id="_9X4BAO7QEfGWr-RpHgEzNA" name="InputPin1" incoming="_9X2L0O7QEfGWr-RpHgEzNA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_9X4BAO7QEfGWr-RpHgEzNA" name="" incoming="_9X2L0O7QEfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="_9X4oEO7QEfGWr-RpHgEzNA" value="1"/>
       </inputValue>
     </node>
     <node xmi:type="uml:ForkNode" xmi:id="_lxXcAO7LEfGWr-RpHgEzNA" name="" incoming="_j0qsgO7QEfGWr-RpHgEzNA" outgoing="_nprPMO7QEfGWr-RpHgEzNA _rw6xYO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA"/>
     <node xmi:type="uml:OpaqueAction" xmi:id="_oIiHsO7LEfGWr-RpHgEzNA" name="Show booking Confirmation" incoming="_nprPMO7QEfGWr-RpHgEzNA" inPartition="_ItBYgO7KEfGWr-RpHgEzNA">
-      <outputValue xmi:type="uml:OutputPin" xmi:id="_2k9iwO7QEfGWr-RpHgEzNA" name="OutputPin1" outgoing="_2k8UoO7QEfGWr-RpHgEzNA">
+      <outputValue xmi:type="uml:OutputPin" xmi:id="_2k9iwO7QEfGWr-RpHgEzNA" name="" outgoing="_2k8UoO7QEfGWr-RpHgEzNA">
         <upperBound xmi:type="uml:LiteralInteger" xmi:id="_2k-J0O7QEfGWr-RpHgEzNA" value="1"/>
       </outputValue>
     </node>
@@ -119,7 +119,7 @@
     <node xmi:type="uml:CentralBufferNode" xmi:id="_QbZHgO7MEfGWr-RpHgEzNA" name="Slot List" incoming="_XlgykO7REfGWr-RpHgEzNA" outgoing="_a-9aoO7REfGWr-RpHgEzNA">
       <upperBound xmi:type="uml:LiteralInteger" xmi:id="_QbZukO7MEfGWr-RpHgEzNA" value="1"/>
     </node>
-    <node xmi:type="uml:CentralBufferNode" xmi:id="_TsnnsO7MEfGWr-RpHgEzNA" name="Chose Slot" incoming="_8Z1g4O7PEfGWr-RpHgEzNA" outgoing="__7itEO7PEfGWr-RpHgEzNA">
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_TsnnsO7MEfGWr-RpHgEzNA" name="Chosen Slot" incoming="_8Z1g4O7PEfGWr-RpHgEzNA" outgoing="__7itEO7PEfGWr-RpHgEzNA">
       <upperBound xmi:type="uml:LiteralInteger" xmi:id="_TsoOwO7MEfGWr-RpHgEzNA" value="1"/>
     </node>
     <node xmi:type="uml:CentralBufferNode" xmi:id="_VB5YkO7MEfGWr-RpHgEzNA" name="Booking Confirmation" incoming="_2k8UoO7QEfGWr-RpHgEzNA" outgoing="_9X2L0O7QEfGWr-RpHgEzNA">
