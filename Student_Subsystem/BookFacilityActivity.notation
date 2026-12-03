@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_QHc_MO7JEfGWr-RpHgEzNA" type="PapyrusUMLActivityDiagram" name="Activity Diagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_QHc_Me7JEfGWr-RpHgEzNA" type="Activity_Shape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_QHc_Mu7JEfGWr-RpHgEzNA" type="Activity_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_QHc_M-7JEfGWr-RpHgEzNA" type="Activity_KeywordLabel"/>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_QHc_NO7JEfGWr-RpHgEzNA" type="Activity_ParameterCompartment">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_QHc_Ne7JEfGWr-RpHgEzNA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_QHc_Nu7JEfGWr-RpHgEzNA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_N-7JEfGWr-RpHgEzNA"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_QHc_OO7JEfGWr-RpHgEzNA" type="Activity_PreconditionCompartment">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_QHc_Oe7JEfGWr-RpHgEzNA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_QHc_Ou7JEfGWr-RpHgEzNA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_O-7JEfGWr-RpHgEzNA"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_QHc_PO7JEfGWr-RpHgEzNA" type="Activity_PostconditionCompartment">
+      <styles xmi:type="notation:SortingStyle" xmi:id="_QHc_Pe7JEfGWr-RpHgEzNA"/>
+      <styles xmi:type="notation:FilteringStyle" xmi:id="_QHc_Pu7JEfGWr-RpHgEzNA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_P-7JEfGWr-RpHgEzNA"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_QHc_QO7JEfGWr-RpHgEzNA" type="Activity_ActivityNodeCompartment">
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_Qe7JEfGWr-RpHgEzNA"/>
+    </children>
+    <element xmi:type="uml:Activity" href="BookFacilityActivity.uml#_QHai8O7JEfGWr-RpHgEzNA"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_QHc_Qu7JEfGWr-RpHgEzNA"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_QHc_Q-7JEfGWr-RpHgEzNA" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_QHc_RO7JEfGWr-RpHgEzNA"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_QHc_Re7JEfGWr-RpHgEzNA" diagramKindId="org.eclipse.papyrus.uml.diagram.activity">
+    <owner xmi:type="uml:Model" href="BookFacilityActivity.uml#_QE-6AO7JEfGWr-RpHgEzNA"/>
+  </styles>
+  <element xmi:type="uml:Activity" href="BookFacilityActivity.uml#_QHai8O7JEfGWr-RpHgEzNA"/>
+</notation:Diagram>
