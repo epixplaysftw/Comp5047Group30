@@ -28,15 +28,15 @@
       <packagedElement xmi:type="uml:Component" xmi:id="_pBEXkO7eEfGWr-RpHgEzNA" name="Parcel Manager"/>
       <packagedElement xmi:type="uml:Component" xmi:id="_v5vfkO7eEfGWr-RpHgEzNA" name="Facility Booking Manager"/>
       <packagedElement xmi:type="uml:Component" xmi:id="__PzDkO7eEfGWr-RpHgEzNA" name="Laundry Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="__t2RgO7eEfGWr-RpHgEzNA" name="Component14"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_AeY9oO7fEfGWr-RpHgEzNA" name="Component15"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_A9xoUO7fEfGWr-RpHgEzNA" name="Component16"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_BWMvYO7fEfGWr-RpHgEzNA" name="Component17"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_B5EL4O7fEfGWr-RpHgEzNA" name="Component18"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_CQa78O7fEfGWr-RpHgEzNA" name="Component19"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_Cp2voO7fEfGWr-RpHgEzNA" name="Component20"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_DB2Y4O7fEfGWr-RpHgEzNA" name="Component21"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_DnNIsO7fEfGWr-RpHgEzNA" name="Component22"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="__t2RgO7eEfGWr-RpHgEzNA" name="Utility Metrics Service"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AeY9oO7fEfGWr-RpHgEzNA" name="Assistant Service"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_A9xoUO7fEfGWr-RpHgEzNA" name="Messaging Service"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_BWMvYO7fEfGWr-RpHgEzNA" name="Emergency Broadcast Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_B5EL4O7fEfGWr-RpHgEzNA" name="Inventory Inspection Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_CQa78O7fEfGWr-RpHgEzNA" name="Deposit Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_Cp2voO7fEfGWr-RpHgEzNA" name="Billing Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_DB2Y4O7fEfGWr-RpHgEzNA" name="Payment Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_DnNIsO7fEfGWr-RpHgEzNA" name="Notification Manager"/>
     </packagedElement>
   </packagedElement>
 </uml:Model>
