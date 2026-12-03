@@ -1,2 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI"/>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_1agT4O6mEfGf5_KhzeS4qQ" type="UseCase" name="StudentUseCaseDiagram" measurementUnit="Pixel">
+  <children xmi:type="notation:Shape" xmi:id="_OLcd8O6nEfGf5_KhzeS4qQ" type="Classifier_SubjectShape">
+    <children xmi:type="notation:DecorationNode" xmi:id="_OLe6MO6nEfGf5_KhzeS4qQ" type="Classifier_NameLabel"/>
+    <children xmi:type="notation:DecorationNode" xmi:id="_OLe6Me6nEfGf5_KhzeS4qQ" type="Classifier_FloatingNameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_OLe6Mu6nEfGf5_KhzeS4qQ" y="15"/>
+    </children>
+    <children xmi:type="notation:BasicCompartment" xmi:id="_OLfhQO6nEfGf5_KhzeS4qQ" type="Classifier_UseCaseCompartment">
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OLfhQe6nEfGf5_KhzeS4qQ"/>
+    </children>
+    <element xmi:type="uml:Component" href="UnidormStudent.uml#_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_OLcd8e6nEfGf5_KhzeS4qQ" x="207" y="215"/>
+  </children>
+  <styles xmi:type="notation:StringValueStyle" xmi:id="_1agT4e6mEfGf5_KhzeS4qQ" name="diagram_compatibility_version" stringValue="1.4.0"/>
+  <styles xmi:type="notation:DiagramStyle" xmi:id="_1agT4u6mEfGf5_KhzeS4qQ"/>
+  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_1agT4-6mEfGf5_KhzeS4qQ" diagramKindId="org.eclipse.papyrus.uml.diagram.useCase">
+    <owner xmi:type="uml:Model" href="UnidormStudent.uml#_sJT5gO6fEfGf5_KhzeS4qQ"/>
+  </styles>
+  <element xmi:type="uml:Model" href="UnidormStudent.uml#_sJT5gO6fEfGf5_KhzeS4qQ"/>
+</notation:Diagram>
