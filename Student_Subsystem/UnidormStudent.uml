@@ -11,21 +11,35 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_bG_NsO6vEfGF1taTo4dOwg" name="register visitor pass" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_c1v1kO6vEfGF1taTo4dOwg" name="request temporary amenity" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_e6pFgO6vEfGF1taTo4dOwg" name="report maintenance issye" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_hspTEO6vEfGF1taTo4dOwg" name="track maintenance ticket" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_lZKoIO6vEfGF1taTo4dOwg" name="rate repair" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_hspTEO6vEfGF1taTo4dOwg" name="track maintenance ticket" subject="_OLUiIO6nEfGf5_KhzeS4qQ">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_y2_Qce61EfGWr-RpHgEzNA" name="ExtensionPoint1"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_lZKoIO6vEfGF1taTo4dOwg" name="rate repair" subject="_OLUiIO6nEfGf5_KhzeS4qQ">
+      <extend xmi:type="uml:Extend" xmi:id="_y2_QcO61EfGWr-RpHgEzNA" extendedCase="_hspTEO6vEfGF1taTo4dOwg" extensionLocation="_y2_Qce61EfGWr-RpHgEzNA"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_m3wtEO6vEfGF1taTo4dOwg" name="collect parcel" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_n5OKEO6vEfGF1taTo4dOwg" name="view parcel history" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_pqtV0O6vEfGF1taTo4dOwg" name="book facility" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_qz-rAO6vEfGF1taTo4dOwg" name="use laundry " subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_qz-rAO6vEfGF1taTo4dOwg" name="use laundry " subject="_OLUiIO6nEfGf5_KhzeS4qQ">
+      <include xmi:type="uml:Include" xmi:id="_zUsAcO6yEfGWr-RpHgEzNA" addition="_dZhbkO6wEfGF1taTo4dOwg"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_CrSeYO6wEfGF1taTo4dOwg" name="view eco dashboard" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_H09G4O6wEfGF1taTo4dOwg" name="ask virtual assistant" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_KhjQAO6wEfGF1taTo4dOwg" name="chat with warden" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_MC0OcO6wEfGF1taTo4dOwg" name="recieve emergency broadcast" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Nf1mEO6wEfGF1taTo4dOwg" name="mark safe at fire drill" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_MC0OcO6wEfGF1taTo4dOwg" name="recieve emergency broadcast" subject="_OLUiIO6nEfGf5_KhzeS4qQ">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_RTq1UO62EfGWr-RpHgEzNA" name="ExtensionPoint1"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Nf1mEO6wEfGF1taTo4dOwg" name="mark safe at fire drill" subject="_OLUiIO6nEfGf5_KhzeS4qQ">
+      <extend xmi:type="uml:Extend" xmi:id="_RTpnMO62EfGWr-RpHgEzNA" extendedCase="_MC0OcO6wEfGF1taTo4dOwg" extensionLocation="_RTq1UO62EfGWr-RpHgEzNA"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_WayH0O6wEfGF1taTo4dOwg" name="complete move in inventory" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Yie0IO6wEfGF1taTo4dOwg" name="schedule move out" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZhvRsO6wEfGF1taTo4dOwg" name="view deposit deductions" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_a8sMwO6wEfGF1taTo4dOwg" name="dispute charge" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_ZhvRsO6wEfGF1taTo4dOwg" name="view deposit deductions" subject="_OLUiIO6nEfGf5_KhzeS4qQ">
+      <extensionPoint xmi:type="uml:ExtensionPoint" xmi:id="_9mgHIO61EfGWr-RpHgEzNA" name="ExtensionPoint1"/>
+    </ownedUseCase>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_a8sMwO6wEfGF1taTo4dOwg" name="dispute charge" subject="_OLUiIO6nEfGf5_KhzeS4qQ">
+      <extend xmi:type="uml:Extend" xmi:id="_9mfgEO61EfGWr-RpHgEzNA" extendedCase="_ZhvRsO6wEfGF1taTo4dOwg" extensionLocation="_9mgHIO61EfGWr-RpHgEzNA"/>
+    </ownedUseCase>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_cFm8oO6wEfGF1taTo4dOwg" name="view payment schedule" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_dZhbkO6wEfGF1taTo4dOwg" name="make payment" subject="_OLUiIO6nEfGf5_KhzeS4qQ"/>
   </packagedElement>
@@ -40,5 +54,30 @@
   <packagedElement xmi:type="uml:Association" xmi:id="_R9luUO6xEfGF1taTo4dOwg"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_TYEvUO6xEfGF1taTo4dOwg"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_UxsNoO6xEfGF1taTo4dOwg"/>
-  <packagedElement xmi:type="uml:Association" xmi:id="_Y81_cO6xEfGF1taTo4dOwg"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_V3BokO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_W4_b4O6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_YMJF0O6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ZEd08O6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_aLvmEO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_a2ArEO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_bwPesO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_c8oZUO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_d-HEcO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_e5gVsO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_fj-PAO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_glCqcO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_hZSK0O6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_ir0JsO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_jqjC0O6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_lUGakO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_nc1osO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_og8xEO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_pemFEO6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_rp3p0O6yEfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_XG0xoO60EfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_Z-sWoO60EfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_cr_DUO60EfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_fAQMAO60EfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_nATLwO60EfGWr-RpHgEzNA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_uCh4YO60EfGWr-RpHgEzNA"/>
 </uml:Model>
