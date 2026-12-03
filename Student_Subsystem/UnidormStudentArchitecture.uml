@@ -4,6 +4,8 @@
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
   <packagedElement xmi:type="uml:Component" xmi:id="_u172AO7aEfGWr-RpHgEzNA" name="UniDorm Student Subsystem">
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_9oET8O7iEfGWr-RpHgEzNA" name="Authenticate"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_O3OuoO7jEfGWr-RpHgEzNA" name="CheckPermission"/>
     <packagedElement xmi:type="uml:Component" xmi:id="_1dNsAO7aEfGWr-RpHgEzNA" name="Student Mobile App">
       <packagedElement xmi:type="uml:Component" xmi:id="_PiWMYO7cEfGWr-RpHgEzNA" name="Student App UI"/>
       <packagedElement xmi:type="uml:Component" xmi:id="__899gO7cEfGWr-RpHgEzNA" name="Authentication Client"/>
@@ -39,4 +41,11 @@
       <packagedElement xmi:type="uml:Component" xmi:id="_DnNIsO7fEfGWr-RpHgEzNA" name="Notification Manager"/>
     </packagedElement>
   </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_EP3nAO7mEfGWr-RpHgEzNA" name="Interface3"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_EpbWgO7mEfGWr-RpHgEzNA" name="Interface4"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_E_rTUO7mEfGWr-RpHgEzNA" name="Interface5"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_FSEq4O7mEfGWr-RpHgEzNA" name="Interface6"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_FkOK0O7mEfGWr-RpHgEzNA" name="Interface7"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_G1wrMO7mEfGWr-RpHgEzNA" name="Interface8"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_HR3YYO7mEfGWr-RpHgEzNA" name="Interface9"/>
 </uml:Model>
