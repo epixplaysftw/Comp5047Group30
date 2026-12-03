@@ -7,7 +7,36 @@
     <packagedElement xmi:type="uml:Component" xmi:id="_1dNsAO7aEfGWr-RpHgEzNA" name="Student Mobile App">
       <packagedElement xmi:type="uml:Component" xmi:id="_PiWMYO7cEfGWr-RpHgEzNA" name="Student App UI"/>
       <packagedElement xmi:type="uml:Component" xmi:id="__899gO7cEfGWr-RpHgEzNA" name="Authentication Client"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_zzi4IO7dEfGWr-RpHgEzNA" name="Media Capture"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_4Gc3wO7dEfGWr-RpHgEzNA" name="Key Store and Lock Communicator"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_KFAvEO7eEfGWr-RpHgEzNA" name="Notification Receiver"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_Mgy1AO7eEfGWr-RpHgEzNA" name="Location Monitor"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_O5MPwO7eEfGWr-RpHgEzNA" name="Offline Draft Queue"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_RyjCgO7eEfGWr-RpHgEzNA" name="D8 Payment Client"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_4uP-8O7aEfGWr-RpHgEzNA" name="Student Cloud Services"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_4uP-8O7aEfGWr-RpHgEzNA" name="Student Cloud Services">
+      <packagedElement xmi:type="uml:Component" xmi:id="_ZITIEO7eEfGWr-RpHgEzNA" name="Authentication Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_ZjLtQO7eEfGWr-RpHgEzNA" name="Permission Checker"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_Z7KvcO7eEfGWr-RpHgEzNA" name="Profile Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_aVZNUO7eEfGWr-RpHgEzNA" name="Contract Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_awnwwO7eEfGWr-RpHgEzNA" name="Digital Key Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_bI9_UO7eEfGWr-RpHgEzNA" name="Visitor Pass Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_jBFLEO7eEfGWr-RpHgEzNA" name="Amenity Request Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_kHZ58O7eEfGWr-RpHgEzNA" name="Ticket Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_mvevcO7eEfGWr-RpHgEzNA" name="Fault Classifer"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_oS0xgO7eEfGWr-RpHgEzNA" name="Media Store"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_pBEXkO7eEfGWr-RpHgEzNA" name="Parcel Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_v5vfkO7eEfGWr-RpHgEzNA" name="Facility Booking Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="__PzDkO7eEfGWr-RpHgEzNA" name="Laundry Manager"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="__t2RgO7eEfGWr-RpHgEzNA" name="Component14"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AeY9oO7fEfGWr-RpHgEzNA" name="Component15"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_A9xoUO7fEfGWr-RpHgEzNA" name="Component16"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_BWMvYO7fEfGWr-RpHgEzNA" name="Component17"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_B5EL4O7fEfGWr-RpHgEzNA" name="Component18"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_CQa78O7fEfGWr-RpHgEzNA" name="Component19"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_Cp2voO7fEfGWr-RpHgEzNA" name="Component20"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_DB2Y4O7fEfGWr-RpHgEzNA" name="Component21"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_DnNIsO7fEfGWr-RpHgEzNA" name="Component22"/>
+    </packagedElement>
   </packagedElement>
 </uml:Model>
