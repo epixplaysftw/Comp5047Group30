@@ -37,7 +37,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_PibE5O7cEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_PiWMYO7cEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Piad0e7cEfGWr-RpHgEzNA" x="54" y="6"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Piad0e7cEfGWr-RpHgEzNA" x="54" y="6" height="72"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="__9HHcO7cEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dzUhO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -54,7 +54,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="__9HHd-7cEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#__899gO7cEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__9HHce7cEfGWr-RpHgEzNA" x="14" y="82"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__9HHce7cEfGWr-RpHgEzNA" x="14" y="82" height="72"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_zzmigO7dEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dxfUO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -71,7 +71,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zznJle7dEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_zzi4IO7dEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zzmige7dEfGWr-RpHgEzNA" x="14" y="162"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_zzmige7dEfGWr-RpHgEzNA" x="14" y="162" height="72"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_4GhJMO7dEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dyGYe_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -88,7 +88,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4GhwRe7dEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_4Gc3wO7dEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4GhJMe7dEfGWr-RpHgEzNA" x="44" y="1026"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4GhJMe7dEfGWr-RpHgEzNA" x="44" y="1026" height="72"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_KFG1sO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dyGY-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -105,7 +105,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KFG1t-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_KFAvEO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KFG1se7eEfGWr-RpHgEzNA" x="74" y="802"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KFG1se7eEfGWr-RpHgEzNA" x="74" y="802" height="72"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_Mg0DIO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dzUhu_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -122,7 +122,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Mg0qNe7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_Mgy1AO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Mg0DIe7eEfGWr-RpHgEzNA" x="74" y="582"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Mg0DIe7eEfGWr-RpHgEzNA" x="74" y="582" height="72"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_O5PTEO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dzUgO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -139,7 +139,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O5P6Je7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_O5MPwO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O5PTEe7eEfGWr-RpHgEzNA" x="54" y="362"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_O5PTEe7eEfGWr-RpHgEzNA" x="54" y="362" height="72"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_RynT8O7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dz7kO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -156,13 +156,13 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Ryn7Be7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_RyjCgO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RynT8e7eEfGWr-RpHgEzNA" x="74" y="702"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_RynT8e7eEfGWr-RpHgEzNA" x="74" y="702" height="72"/>
           </children>
           <styles xmi:type="notation:TitleStyle" xmi:id="_1dR9du7aEfGWr-RpHgEzNA"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1dR9d-7aEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_1dNsAO7aEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1dR9ce7aEfGWr-RpHgEzNA" x="54" y="102" width="341" height="1305"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1dR9ce7aEfGWr-RpHgEzNA" x="54" y="102" width="341" height="1307"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_4uU3cO7aEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_4uU3cu7aEfGWr-RpHgEzNA" type="Component_NameLabel_CCN"/>
@@ -185,7 +185,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZjQlxe7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_ZjLtQO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZjP-se7eEfGWr-RpHgEzNA" x="211" y="889" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZjP-se7eEfGWr-RpHgEzNA" x="211" y="889" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_Z7PA4O7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmnO_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -202,7 +202,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Z7PA5-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_Z7KvcO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Z7PA4e7eEfGWr-RpHgEzNA" x="91" y="82" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Z7PA4e7eEfGWr-RpHgEzNA" x="91" y="82" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_aVc3sO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmou_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -219,7 +219,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aVc3t-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_aVZNUO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aVc3se7eEfGWr-RpHgEzNA" x="331" y="293" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_aVc3se7eEfGWr-RpHgEzNA" x="331" y="293" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_awsCMO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_UEAScO_IEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -235,7 +235,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_awsCN-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_awnwwO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_awsCMe7eEfGWr-RpHgEzNA" x="51" y="1133" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_awsCMe7eEfGWr-RpHgEzNA" x="51" y="1133" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_bJCQwO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVZbxO_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -252,7 +252,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_bJCQx-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_bI9_UO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_bJCQwe7eEfGWr-RpHgEzNA" x="251" y="1160" height="63"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_bJCQwe7eEfGWr-RpHgEzNA" x="251" y="1160" height="65"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_jBLRsO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmnu_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -269,7 +269,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jBL4wu7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_jBFLEO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jBLRse7eEfGWr-RpHgEzNA" x="291" y="95" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_jBLRse7eEfGWr-RpHgEzNA" x="291" y="95" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_mvjn8O7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0ue_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -286,7 +286,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mvkPBe7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_mvevcO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mvjn8e7eEfGWr-RpHgEzNA" x="41" y="509" height="67"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mvjn8e7eEfGWr-RpHgEzNA" x="41" y="509" height="69"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_oS6REO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmpu_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -303,7 +303,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oS64Iu7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_oS0xgO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oS6REe7eEfGWr-RpHgEzNA" x="91" y="315" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_oS6REe7eEfGWr-RpHgEzNA" x="91" y="315" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_pBJQEO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmpO_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -320,7 +320,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pBJQF-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_pBEXkO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pBJQEe7eEfGWr-RpHgEzNA" x="111" y="233" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pBJQEe7eEfGWr-RpHgEzNA" x="111" y="233" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="__P5KMO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmmO_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -337,7 +337,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="__P5KN-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#__PzDkO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__P5KMe7eEfGWr-RpHgEzNA" x="91" y="2" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__P5KMe7eEfGWr-RpHgEzNA" x="91" y="2" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="__t7xEO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0u-_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -354,7 +354,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="__t7xF-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#__t2RgO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__t7xEe7eEfGWr-RpHgEzNA" x="151" y="575" width="141" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="__t7xEe7eEfGWr-RpHgEzNA" x="151" y="575" width="141" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_Aed2IO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0ze_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -371,7 +371,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Aed2J-7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_AeY9oO7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Aed2Ie7fEfGWr-RpHgEzNA" x="111" y="1069" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Aed2Ie7fEfGWr-RpHgEzNA" x="111" y="1069" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_A94WAO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmoO_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -388,7 +388,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_A949Fe7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_A9xoUO7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_A94WAe7fEfGWr-RpHgEzNA" x="391" y="193" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_A94WAe7fEfGWr-RpHgEzNA" x="391" y="193" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_BWS2AO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0ve_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -405,7 +405,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BWS2B-7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_BWMvYO7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BWS2Ae7fEfGWr-RpHgEzNA" x="311" y="615" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BWS2Ae7fEfGWr-RpHgEzNA" x="311" y="615" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_B5KSgO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0te_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -422,7 +422,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B5KSh-7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_B5EL4O7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B5KSge7fEfGWr-RpHgEzNA" x="271" y="375" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_B5KSge7fEfGWr-RpHgEzNA" x="271" y="375" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_CQhCkO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0w-_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -439,7 +439,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CQhCl-7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_CQa78O7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CQhCke7fEfGWr-RpHgEzNA" x="261" y="689" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_CQhCke7fEfGWr-RpHgEzNA" x="261" y="689" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_Cp8PMO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0xe_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -456,7 +456,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Cp82Re7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_Cp2voO7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Cp8PMe7fEfGWr-RpHgEzNA" x="218" y="750" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Cp8PMe7fEfGWr-RpHgEzNA" x="218" y="750" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_DB8fgO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0x-_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -473,7 +473,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DB8fh-7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_DB2Y4O7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DB8fge7fEfGWr-RpHgEzNA" x="161" y="809" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DB8fge7fEfGWr-RpHgEzNA" x="161" y="809" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_DnTPUO7fEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0z-_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -490,7 +490,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DnTPV-7fEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_DnNIsO7fEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DnTPUe7fEfGWr-RpHgEzNA" x="351" y="1069" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DnTPUe7fEfGWr-RpHgEzNA" x="351" y="1069" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_kHeLYO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0t-_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -507,7 +507,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kHeLZ-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_kHZ58O7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kHeLYe7eEfGWr-RpHgEzNA" x="91" y="433" height="67"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kHeLYe7eEfGWr-RpHgEzNA" x="91" y="433" height="69"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_ZIYnoO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="14" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmmu_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -523,7 +523,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZIYnp-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_ZITIEO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZIYnoe7eEfGWr-RpHgEzNA" x="311" y="22" height="68"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ZIYnoe7eEfGWr-RpHgEzNA" x="311" y="22" height="70"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_v50_IO7eEfGWr-RpHgEzNA" type="Component_PackagedElementShape_CCN" fontName="Arial" fontHeight="15" bold="true">
             <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVY0ye_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -540,7 +540,7 @@
               <layoutConstraint xmi:type="notation:Bounds" xmi:id="_v50_J-7eEfGWr-RpHgEzNA"/>
             </children>
             <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_v5vfkO7eEfGWr-RpHgEzNA"/>
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_v50_Ie7eEfGWr-RpHgEzNA" x="11" y="955" height="54"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_v50_Ie7eEfGWr-RpHgEzNA" x="11" y="955" height="56"/>
           </children>
           <children xmi:type="notation:Shape" xmi:id="_LZiCY-_YEfGpucqbZuejYw" type="StereotypeComment">
             <styles xmi:type="notation:TitleStyle" xmi:id="_LZiCZO_YEfGpucqbZuejYw"/>
@@ -722,7 +722,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uU3d-7aEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Component" href="UnidormStudentArchitecture.uml#_4uP-8O7aEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uU3ce7aEfGWr-RpHgEzNA" x="877" y="122" width="541" height="1281"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_4uU3ce7aEfGWr-RpHgEzNA" x="877" y="122" width="541" height="1283"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_HR4mgO7mEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d0io-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -747,7 +747,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HR5Nme7mEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_HR3YYO7mEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HR4mge7mEfGWr-RpHgEzNA" x="734" y="246" height="48"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HR4mge7mEfGWr-RpHgEzNA" x="734" y="246" height="50"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_G1ygYO7mEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wzO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -772,7 +772,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G1zHfO7mEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_G1wrMO7mEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G1ygYe7mEfGWr-RpHgEzNA" x="644" y="1290" height="48"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G1ygYe7mEfGWr-RpHgEzNA" x="644" y="1290" height="50"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_Epfn8O7mEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wzu_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -797,7 +797,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EpgPBO7mEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_EpbWgO7mEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Epfn8e7mEfGWr-RpHgEzNA" x="584" y="1342" height="48"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Epfn8e7mEfGWr-RpHgEzNA" x="584" y="1342" height="50"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_E_tIgO7mEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1w0O_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -822,7 +822,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_E_tIju7mEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_E_rTUO7mEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_E_tIge7mEfGWr-RpHgEzNA" x="694" y="1382" height="48"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_E_tIge7mEfGWr-RpHgEzNA" x="694" y="1382" height="50"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_FkQAAO7mEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jue_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -847,7 +847,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FkQADu7mEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_FkOK0O7mEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FkQAAe7mEfGWr-RpHgEzNA" x="594" y="542" height="48"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FkQAAe7mEfGWr-RpHgEzNA" x="594" y="542" height="50"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_EQOzYO7mEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jt-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -872,7 +872,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQPafO7mEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_EP3nAO7mEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQOzYe7mEfGWr-RpHgEzNA" x="574" y="486" height="48"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_EQOzYe7mEfGWr-RpHgEzNA" x="574" y="486" height="50"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_qHW7IO7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jve_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -897,7 +897,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qHZXae7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_qG8rcO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qHW7Ie7nEfGWr-RpHgEzNA" x="614" y="626" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qHW7Ie7nEfGWr-RpHgEzNA" x="614" y="626" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_rMzgQO7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jwe_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -922,7 +922,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rM0HVO7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_rMwc8O7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rMzgQe7nEfGWr-RpHgEzNA" x="754" y="662" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rMzgQe7nEfGWr-RpHgEzNA" x="754" y="662" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_rn9LMO7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jte_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -947,7 +947,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rn9ySe7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_rn5g0O7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rn9LMe7nEfGWr-RpHgEzNA" x="734" y="446" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_rn9LMe7nEfGWr-RpHgEzNA" x="734" y="446" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_sAni0O7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jse_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -972,7 +972,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sAoJ7O7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_sAj4cO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sAni0e7nEfGWr-RpHgEzNA" x="754" y="353" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sAni0e7nEfGWr-RpHgEzNA" x="754" y="353" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_sYTqEO7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d0ioe_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -997,7 +997,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sYURLO7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_sYP_sO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sYTqEe7nEfGWr-RpHgEzNA" x="534" y="322" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sYTqEe7nEfGWr-RpHgEzNA" x="534" y="322" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_suZ14O7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Js-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1022,7 +1022,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_suac_O7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_suWLgO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_suZ14e7nEfGWr-RpHgEzNA" x="574" y="382" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_suZ14e7nEfGWr-RpHgEzNA" x="574" y="382" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_uBzXcO7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dz7lu_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1047,7 +1047,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uBzXfu7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_uBxiQO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uBzXce7nEfGWr-RpHgEzNA" x="654" y="55" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uBzXce7nEfGWr-RpHgEzNA" x="654" y="55" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_uY3MkO7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dz7mO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1072,7 +1072,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uY3zrO7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_uY0wUO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uY3Mke7nEfGWr-RpHgEzNA" x="674" y="122" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uY3Mke7nEfGWr-RpHgEzNA" x="674" y="122" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_LKjZ0O7pEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jxe_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1097,7 +1097,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LKkA7O7pEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_LKhkoO7pEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LKjZ0e7pEfGWr-RpHgEzNA" x="654" y="782" height="43"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LKjZ0e7pEfGWr-RpHgEzNA" x="654" y="782" height="45"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_Lc01kO7pEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wwO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1122,7 +1122,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Lc01nu7pEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_LczAYO7pEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Lc01ke7pEfGWr-RpHgEzNA" x="654" y="842" height="43"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Lc01ke7pEfGWr-RpHgEzNA" x="654" y="842" height="45"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_GdWq4O7pEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jv-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1147,7 +1147,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GdXR_O7pEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_GdOIAO7pEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GdWq4e7pEfGWr-RpHgEzNA" x="594" y="686" height="43"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GdWq4e7pEfGWr-RpHgEzNA" x="594" y="686" height="45"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_MLFpwO7pEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wwu_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1172,7 +1172,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MLFpzu7pEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_MLD0kO7pEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MLFpwe7pEfGWr-RpHgEzNA" x="654" y="902" height="43"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_MLFpwe7pEfGWr-RpHgEzNA" x="654" y="902" height="45"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_Mhf-oO7pEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wyu_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1197,7 +1197,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Mhgls-7pEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_MheJcO7pEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Mhf-oe7pEfGWr-RpHgEzNA" x="594" y="1095" height="43"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Mhf-oe7pEfGWr-RpHgEzNA" x="594" y="1095" height="45"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_s4zdIO7pEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wxO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1222,7 +1222,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s41SWe7pEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_s4tWgO7pEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4zdIe7pEfGWr-RpHgEzNA" x="434" y="1035" height="41"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_s4zdIe7pEfGWr-RpHgEzNA" x="434" y="1035" height="43"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_5LceAO7qEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2dz7mu_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1247,7 +1247,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_5LceDu7qEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_9oET8O7iEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HG5l4e7jEfGWr-RpHgEzNA" x="734" y="186" width="121" height="41"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_HG5l4e7jEfGWr-RpHgEzNA" x="734" y="186" width="121" height="43"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_JHI7IO7qEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmlu_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1272,7 +1272,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JHI7Lu7qEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_JHHF8O7qEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JHI7Ie7qEfGWr-RpHgEzNA" x="894" y="55" height="61"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_JHI7Ie7qEfGWr-RpHgEzNA" x="894" y="55" height="63"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_H_U-gO7qEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wyO_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1297,7 +1297,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_VllO7qEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_H_R7MO7qEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_U-ge7qEfGWr-RpHgEzNA" x="714" y="962" height="41"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_H_U-ge7qEfGWr-RpHgEzNA" x="714" y="962" height="43"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_tc_aMO7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Ju-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1322,7 +1322,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tdABTO7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_tc6hsO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tc_aMe7nEfGWr-RpHgEzNA" x="414" y="722" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tc_aMe7nEfGWr-RpHgEzNA" x="414" y="722" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_J_pF4O7pEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1wxu_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1347,7 +1347,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_J_ps9O7pEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_J_lbgO7pEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_J_pF4e7pEfGWr-RpHgEzNA" x="414" y="1082" height="43"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_J_pF4e7pEfGWr-RpHgEzNA" x="414" y="1082" height="45"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_tKCB8O7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Jw-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1372,7 +1372,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tKCpC-7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_tJ-XkO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tKCB8e7nEfGWr-RpHgEzNA" x="434" y="845" height="40"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tKCB8e7nEfGWr-RpHgEzNA" x="434" y="845" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_Gr_uYO7qEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmlO_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1397,7 +1397,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GsAVfO7qEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_Gr95MO7qEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Gr_uYe7qEfGWr-RpHgEzNA" x="1134" y="53" height="41"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Gr_uYe7qEfGWr-RpHgEzNA" x="1134" y="53" height="43"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_GD07IO7qEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_OVXmku_GEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
@@ -1422,7 +1422,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GD1iO-7qEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_GDkccO7qEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GD07Ie7qEfGWr-RpHgEzNA" x="1294" y="62" height="41"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_GD07Ie7qEfGWr-RpHgEzNA" x="1294" y="62" height="43"/>
       </children>
       <styles xmi:type="notation:TitleStyle" xmi:id="_u2AuhO7aEfGWr-RpHgEzNA"/>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_u2Auhe7aEfGWr-RpHgEzNA"/>
