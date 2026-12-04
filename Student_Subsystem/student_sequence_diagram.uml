@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_qprMEO_6EfGpucqbZuejYw" name="student_sequence_diagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_qtWLIO_6EfGpucqbZuejYw">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Interaction" xmi:id="_qrUx4O_6EfGpucqbZuejYw" name="Interaction1">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_qst5AO_6EfGpucqbZuejYw" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.end">
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_tk6poPAEEfGT8K7ueful7Q" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_tkvqgPAEEfGT8K7ueful7Q"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_tk73wfAEEfGT8K7ueful7Q" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_tk4NYPAEEfGT8K7ueful7Q"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_TyCyYPANEfGT8K7ueful7Q" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_TyCLUPANEfGT8K7ueful7Q _Tx7doPANEfGT8K7ueful7Q"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_uN58QfAEEfGT8K7ueful7Q" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_uN5VMPAEEfGT8K7ueful7Q"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_wFHVgPAEEfGT8K7ueful7Q" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.start" references="_wFDrIPAEEfGT8K7ueful7Q"/>
+      <contents xmi:type="ecore:EAnnotation" xmi:id="_tk73wvAEEfGT8K7ueful7Q" source="org.eclipse.papyrus.sirius.uml.diagram.sequence.finish" references="_tkvqgPAEEfGT8K7ueful7Q"/>
+    </eAnnotations>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_AK544O_7EfGpucqbZuejYw" name="ViewAvailability" coveredBy="_tkvqgPAEEfGT8K7ueful7Q _tk4NYPAEEfGT8K7ueful7Q _TyCLUPANEfGT8K7ueful7Q _uN5VMPAEEfGT8K7ueful7Q _wFDrIPAEEfGT8K7ueful7Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_qoZJ8PALEfGT8K7ueful7Q" name="BookingService"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_-WcRoO_6EfGpucqbZuejYw" name="BookFacility" coveredBy="_tkvqgPAEEfGT8K7ueful7Q _tk4NYPAEEfGT8K7ueful7Q _uN5VMPAEEfGT8K7ueful7Q _wFDrIPAEEfGT8K7ueful7Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_Bmcp0O_7EfGpucqbZuejYw" name="CheckPermission" coveredBy="_tkvqgPAEEfGT8K7ueful7Q _tk4NYPAEEfGT8K7ueful7Q _uN5VMPAEEfGT8K7ueful7Q _wFDrIPAEEfGT8K7ueful7Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_DILiUO_7EfGpucqbZuejYw" name="BookingRepository" coveredBy="_tkvqgPAEEfGT8K7ueful7Q _tk4NYPAEEfGT8K7ueful7Q _uN5VMPAEEfGT8K7ueful7Q _wFDrIPAEEfGT8K7ueful7Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_kvG1oO_7EfGpucqbZuejYw" name="BookingPolicy" coveredBy="_tkvqgPAEEfGT8K7ueful7Q _tk4NYPAEEfGT8K7ueful7Q _uN5VMPAEEfGT8K7ueful7Q _wFDrIPAEEfGT8K7ueful7Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_nWMMoO_7EfGpucqbZuejYw" name="Slot" coveredBy="_tkvqgPAEEfGT8K7ueful7Q _tk4NYPAEEfGT8K7ueful7Q _uN5VMPAEEfGT8K7ueful7Q _wFDrIPAEEfGT8K7ueful7Q"/>
+    <lifeline xmi:type="uml:Lifeline" xmi:id="_n7cOwO_7EfGpucqbZuejYw" name="SendNotification" coveredBy="_tkvqgPAEEfGT8K7ueful7Q _tk4NYPAEEfGT8K7ueful7Q _uN5VMPAEEfGT8K7ueful7Q _wFDrIPAEEfGT8K7ueful7Q"/>
+    <fragment xmi:type="uml:CombinedFragment" xmi:id="_tkvqgPAEEfGT8K7ueful7Q" name="CombinedFragment1" covered="_-WcRoO_6EfGpucqbZuejYw _AK544O_7EfGpucqbZuejYw _Bmcp0O_7EfGpucqbZuejYw _DILiUO_7EfGpucqbZuejYw _kvG1oO_7EfGpucqbZuejYw _nWMMoO_7EfGpucqbZuejYw _n7cOwO_7EfGpucqbZuejYw" interactionOperator="alt">
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_tk4NYPAEEfGT8K7ueful7Q" name="InteractionOperand1" covered="_-WcRoO_6EfGpucqbZuejYw _AK544O_7EfGpucqbZuejYw _Bmcp0O_7EfGpucqbZuejYw _DILiUO_7EfGpucqbZuejYw _kvG1oO_7EfGpucqbZuejYw _nWMMoO_7EfGpucqbZuejYw _n7cOwO_7EfGpucqbZuejYw">
+        <fragment xmi:type="uml:MessageOccurrenceSpecification" xmi:id="_TyCLUPANEfGT8K7ueful7Q" name="Message1receiveEvent" covered="_AK544O_7EfGpucqbZuejYw" message="_Tx7doPANEfGT8K7ueful7Q"/>
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_tk73wPAEEfGT8K7ueful7Q" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_1za8IPAEEfGT8K7ueful7Q" name="LiteralString1" value="request = ViewAvailability"/>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_uN5VMPAEEfGT8K7ueful7Q" name="InteractionOperand2" covered="_-WcRoO_6EfGpucqbZuejYw _AK544O_7EfGpucqbZuejYw _Bmcp0O_7EfGpucqbZuejYw _DILiUO_7EfGpucqbZuejYw _kvG1oO_7EfGpucqbZuejYw _nWMMoO_7EfGpucqbZuejYw _n7cOwO_7EfGpucqbZuejYw">
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_uN58QPAEEfGT8K7ueful7Q" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_CEIf0PAFEfGT8K7ueful7Q" name="LiteralString1" value="request = BookFacility"/>
+        </guard>
+      </operand>
+      <operand xmi:type="uml:InteractionOperand" xmi:id="_wFDrIPAEEfGT8K7ueful7Q" name="InteractionOperand3" covered="_-WcRoO_6EfGpucqbZuejYw _AK544O_7EfGpucqbZuejYw _Bmcp0O_7EfGpucqbZuejYw _DILiUO_7EfGpucqbZuejYw _kvG1oO_7EfGpucqbZuejYw _nWMMoO_7EfGpucqbZuejYw _n7cOwO_7EfGpucqbZuejYw">
+        <guard xmi:type="uml:InteractionConstraint" xmi:id="_wFGucPAEEfGT8K7ueful7Q" name="guard">
+          <specification xmi:type="uml:LiteralString" xmi:id="_vjq7sPAMEfGT8K7ueful7Q" name="LiteralString1" value="CancelBooking"/>
+        </guard>
+      </operand>
+    </fragment>
+    <message xmi:type="uml:Message" xmi:id="_Tx7doPANEfGT8K7ueful7Q" name="Message1" messageSort="asynchCall" receiveEvent="_TyCLUPANEfGT8K7ueful7Q"/>
+  </packagedElement>
+</uml:Model>

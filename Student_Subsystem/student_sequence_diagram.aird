@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/sequence/description/2.0.0" xmlns:description_2="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:sequence="http://www.eclipse.org/sirius/diagram/sequence/2.0.0" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/sequence/description/2.0.0 http://www.eclipse.org/sirius/diagram/sequence/2.0.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_qpb7gO_6EfGpucqbZuejYw" selectedViews="_qp7qwO_6EfGpucqbZuejYw _qqaL4O_6EfGpucqbZuejYw _qqnnQO_6EfGpucqbZuejYw _qqrRoO_6EfGpucqbZuejYw _qqtt4O_6EfGpucqbZuejYw _qqymYO_6EfGpucqbZuejYw _qq2QwO_6EfGpucqbZuejYw _qq6iMO_6EfGpucqbZuejYw _qq9lgO_6EfGpucqbZuejYw _qrBP4O_6EfGpucqbZuejYw _qrKZ0O_6EfGpucqbZuejYw" version="15.4.1.202403191723">
+    <semanticResources>student_sequence_diagram.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Ecore.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml</semanticResources>
+    <semanticResources>pathmap://UML_PROFILES/Standard.profile.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/UML.metamodel.uml</semanticResources>
+    <semanticResources>pathmap://UML_METAMODELS/Ecore.metamodel.uml</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qp7qwO_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.compositestructure/description/papyrus_compositestructure.odesign#//@ownedViewpoints[name='CompositeStructureDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qqaL4O_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.clazz/description/papyrus_class.odesign#//@ownedViewpoints[name='ClassDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qqnnQO_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.activity/description/papyrus_activity.odesign#//@ownedViewpoints[name='ActivityDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qqrRoO_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.pkg/description/papyrus_package.odesign#//@ownedViewpoints[name='PackageDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qqtt4O_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.communication/description/papyrus_communication.odesign#//@ownedViewpoints[name='CommunicationDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qqymYO_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.component/description/papyrus_component.odesign#//@ownedViewpoints[name='ComponentDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qq2QwO_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.statemachine/description/papyrus_statemachine.odesign#//@ownedViewpoints[name='StateMachineDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qq6iMO_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.usecase/description/papyrus_usecase.odesign#//@ownedViewpoints[name='UseCaseDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qq9lgO_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_qsi54O_6EfGpucqbZuejYw" name="New Sequence Diagram" repPath="#_qsXTsO_6EfGpucqbZuejYw" changeId="1796411137822">
+        <description xmi:type="description_1:SequenceDiagramDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']"/>
+        <target xmi:type="uml:Interaction" href="student_sequence_diagram.uml#_qrUx4O_6EfGpucqbZuejYw"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qrBP4O_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.deployment/description/papyrus_deployment.odesign#//@ownedViewpoints[name='DeploymentDiagram']"/>
+    </ownedViews>
+    <ownedViews xmi:type="viewpoint:DView" uid="_qrKZ0O_6EfGpucqbZuejYw">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.properties.uml/description/umlProperties.odesign#//@ownedViewpoints[name='UmlProperties']"/>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <sequence:SequenceDDiagram uid="_qsXTsO_6EfGpucqbZuejYw" synchronized="false">
+    <eAnnotations xmi:type="description:DAnnotation" uid="_qtIIsO_6EfGpucqbZuejYw" source="Papyrus-SiriusDiagram">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_qtIvwO_6EfGpucqbZuejYw" key="Papyrus-SiriusDiagram-ImplementationId" value="org.eclipse.papyrus.sirius.uml.diagram.sequence"/>
+    </eAnnotations>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_qsoZcO_6EfGpucqbZuejYw" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_qsoZce_6EfGpucqbZuejYw" type="Sirius" element="_qsXTsO_6EfGpucqbZuejYw" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_qtBbAO_6EfGpucqbZuejYw" type="2002" element="_qsyKcO_6EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_qtCCEO_6EfGpucqbZuejYw" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_qtCCEe_6EfGpucqbZuejYw" type="7001">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_qtCCEu_6EfGpucqbZuejYw"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_qtCCE-_6EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_qtBbAe_6EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qtBbAu_6EfGpucqbZuejYw" x="-1" width="1392" height="622"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_-XFx4O_6EfGpucqbZuejYw" type="2001" element="_-W9PAO_6EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_-XGY8O_6EfGpucqbZuejYw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_-XGY8e_6EfGpucqbZuejYw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-XGY8u_6EfGpucqbZuejYw" type="3001" element="_-W-dIe_6EfGpucqbZuejYw">
+            <children xmi:type="notation:Node" xmi:id="_-XGY9e_6EfGpucqbZuejYw" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_-XGY9u_6EfGpucqbZuejYw" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_-XHAA-_6EfGpucqbZuejYw" type="3003" element="_-W-dIu_6EfGpucqbZuejYw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_-XHABO_6EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-XHABe_6EfGpucqbZuejYw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_-XHABu_6EfGpucqbZuejYw" type="3001" element="_-W-dI-_6EfGpucqbZuejYw">
+              <children xmi:type="notation:Node" xmi:id="_-XHACe_6EfGpucqbZuejYw" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_-XHACu_6EfGpucqbZuejYw" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_-XJcQO_6EfGpucqbZuejYw" type="3005" element="_-W-dJO_6EfGpucqbZuejYw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_-XJcQe_6EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-XJcQu_6EfGpucqbZuejYw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_-XHAB-_6EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-XHACO_6EfGpucqbZuejYw" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_-XGY8-_6EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-XGY9O_6EfGpucqbZuejYw" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-XHAAO_6EfGpucqbZuejYw" type="3003" element="_-W92EO_6EfGpucqbZuejYw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_-XHAAe_6EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-XHAAu_6EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_-XFx4e_6EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-XFx4u_6EfGpucqbZuejYw" x="576" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_ALEQ8O_7EfGpucqbZuejYw" type="2001" element="_AK-KUO_7EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_ALFfEO_7EfGpucqbZuejYw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_ALFfEe_7EfGpucqbZuejYw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ALGGIO_7EfGpucqbZuejYw" type="3001" element="_AK-xYe_7EfGpucqbZuejYw">
+            <children xmi:type="notation:Node" xmi:id="_ALGGI-_7EfGpucqbZuejYw" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ALGGJO_7EfGpucqbZuejYw" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ALGtM-_7EfGpucqbZuejYw" type="3003" element="_AK_YcO_7EfGpucqbZuejYw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ALGtNO_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ALGtNe_7EfGpucqbZuejYw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ALGtNu_7EfGpucqbZuejYw" type="3001" element="_AK_Yce_7EfGpucqbZuejYw">
+              <children xmi:type="notation:Node" xmi:id="_ALGtOe_7EfGpucqbZuejYw" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_ALGtOu_7EfGpucqbZuejYw" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_ALIiYO_7EfGpucqbZuejYw" type="3005" element="_AK_Ycu_7EfGpucqbZuejYw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_ALIiYe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ALIiYu_7EfGpucqbZuejYw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ALGtN-_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ALGtOO_7EfGpucqbZuejYw" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_ALGGIe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ALGGIu_7EfGpucqbZuejYw" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_ALGtMO_7EfGpucqbZuejYw" type="3003" element="_AK-KUe_7EfGpucqbZuejYw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_ALGtMe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ALGtMu_7EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_ALEQ8e_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ALEQ8u_7EfGpucqbZuejYw" x="289" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Bmno8O_7EfGpucqbZuejYw" type="2001" element="_BmefAO_7EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_BmpeIO_7EfGpucqbZuejYw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_BmpeIe_7EfGpucqbZuejYw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BmqFMO_7EfGpucqbZuejYw" type="3001" element="_BmftIO_7EfGpucqbZuejYw">
+            <children xmi:type="notation:Node" xmi:id="_BmqFM-_7EfGpucqbZuejYw" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_BmqFNO_7EfGpucqbZuejYw" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmqsQO_7EfGpucqbZuejYw" type="3003" element="_BmftIe_7EfGpucqbZuejYw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_BmqsQe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BmqsQu_7EfGpucqbZuejYw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_BmqsQ-_7EfGpucqbZuejYw" type="3001" element="_BmftIu_7EfGpucqbZuejYw">
+              <children xmi:type="notation:Node" xmi:id="_BmqsRu_7EfGpucqbZuejYw" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_BmqsR-_7EfGpucqbZuejYw" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_BmshcO_7EfGpucqbZuejYw" type="3005" element="_BmftI-_7EfGpucqbZuejYw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_Bmshce_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bmshcu_7EfGpucqbZuejYw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_BmqsRO_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BmqsRe_7EfGpucqbZuejYw" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_BmqFMe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BmqFMu_7EfGpucqbZuejYw" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_BmqFNe_7EfGpucqbZuejYw" type="3003" element="_BmfGEO_7EfGpucqbZuejYw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_BmqFNu_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_BmqFN-_7EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_Bmno8e_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Bmno8u_7EfGpucqbZuejYw" x="700" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_DIaL0O_7EfGpucqbZuejYw" type="2001" element="_DIRB4O_7EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_DIay4O_7EfGpucqbZuejYw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_DIay4e_7EfGpucqbZuejYw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_DIbZ8O_7EfGpucqbZuejYw" type="3001" element="_DIS3EO_7EfGpucqbZuejYw">
+            <children xmi:type="notation:Node" xmi:id="_DIbZ8-_7EfGpucqbZuejYw" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_DIbZ9O_7EfGpucqbZuejYw" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_DIcBA-_7EfGpucqbZuejYw" type="3003" element="_DITeIO_7EfGpucqbZuejYw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_DIcBBO_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DIcBBe_7EfGpucqbZuejYw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_DIcBBu_7EfGpucqbZuejYw" type="3001" element="_DITeIe_7EfGpucqbZuejYw">
+              <children xmi:type="notation:Node" xmi:id="_DIcBCe_7EfGpucqbZuejYw" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_DIcBCu_7EfGpucqbZuejYw" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_DId2MO_7EfGpucqbZuejYw" type="3005" element="_DITeIu_7EfGpucqbZuejYw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_DId2Me_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DId2Mu_7EfGpucqbZuejYw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_DIcBB-_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DIcBCO_7EfGpucqbZuejYw" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_DIbZ8e_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DIbZ8u_7EfGpucqbZuejYw" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_DIcBAO_7EfGpucqbZuejYw" type="3003" element="_DISQAO_7EfGpucqbZuejYw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_DIcBAe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DIcBAu_7EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_DIaL0e_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_DIaL0u_7EfGpucqbZuejYw" x="828" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_kv4RsO_7EfGpucqbZuejYw" type="2001" element="_kvrdYO_7EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_kv6G4O_7EfGpucqbZuejYw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_kv6G4e_7EfGpucqbZuejYw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_kv6t8O_7EfGpucqbZuejYw" type="3001" element="_kvvu0O_7EfGpucqbZuejYw">
+            <children xmi:type="notation:Node" xmi:id="_kv6t8-_7EfGpucqbZuejYw" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_kv6t9O_7EfGpucqbZuejYw" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kv7VAO_7EfGpucqbZuejYw" type="3003" element="_kvvu0e_7EfGpucqbZuejYw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kv7VAe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kv7VAu_7EfGpucqbZuejYw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_kv7VA-_7EfGpucqbZuejYw" type="3001" element="_kvvu0u_7EfGpucqbZuejYw">
+              <children xmi:type="notation:Node" xmi:id="_kv7VBu_7EfGpucqbZuejYw" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_kv7VB-_7EfGpucqbZuejYw" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_kv-YUO_7EfGpucqbZuejYw" type="3005" element="_kvvu0-_7EfGpucqbZuejYw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_kv-YUe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kv-YUu_7EfGpucqbZuejYw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_kv7VBO_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kv7VBe_7EfGpucqbZuejYw" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_kv6t8e_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kv6t8u_7EfGpucqbZuejYw" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_kv6t9e_7EfGpucqbZuejYw" type="3003" element="_kvtSkO_7EfGpucqbZuejYw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_kv6t9u_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kv6t9-_7EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_kv4Rse_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_kv4Rsu_7EfGpucqbZuejYw" x="969" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_nWRFIO_7EfGpucqbZuejYw" type="2001" element="_nWNawO_7EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_nWRsMO_7EfGpucqbZuejYw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_nWRsMe_7EfGpucqbZuejYw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_nWS6UO_7EfGpucqbZuejYw" type="3001" element="_nWNaw-_7EfGpucqbZuejYw">
+            <children xmi:type="notation:Node" xmi:id="_nWThYe_7EfGpucqbZuejYw" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_nWThYu_7EfGpucqbZuejYw" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_nWUvgO_7EfGpucqbZuejYw" type="3003" element="_nWNaxO_7EfGpucqbZuejYw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_nWUvge_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nWUvgu_7EfGpucqbZuejYw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_nWUvg-_7EfGpucqbZuejYw" type="3001" element="_nWNaxe_7EfGpucqbZuejYw">
+              <children xmi:type="notation:Node" xmi:id="_nWUvhu_7EfGpucqbZuejYw" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_nWUvh-_7EfGpucqbZuejYw" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_nWXLwO_7EfGpucqbZuejYw" type="3005" element="_nWNaxu_7EfGpucqbZuejYw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_nWXLwe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nWXLwu_7EfGpucqbZuejYw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_nWUvhO_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nWUvhe_7EfGpucqbZuejYw" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_nWS6Ue_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nWThYO_7EfGpucqbZuejYw" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_nWUIcO_7EfGpucqbZuejYw" type="3003" element="_nWNawe_7EfGpucqbZuejYw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_nWUIce_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nWUIcu_7EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_nWRFIe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_nWRFIu_7EfGpucqbZuejYw" x="1104" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_n7f5IO_7EfGpucqbZuejYw" type="2001" element="_n7c10O_7EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_n7ggMO_7EfGpucqbZuejYw" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_n7ggMe_7EfGpucqbZuejYw" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_n7ggMu_7EfGpucqbZuejYw" type="3001" element="_n7c10-_7EfGpucqbZuejYw">
+            <children xmi:type="notation:Node" xmi:id="_n7ggNe_7EfGpucqbZuejYw" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_n7ggNu_7EfGpucqbZuejYw" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_n7hHQ-_7EfGpucqbZuejYw" type="3003" element="_n7c11O_7EfGpucqbZuejYw">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_n7hHRO_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_n7hHRe_7EfGpucqbZuejYw"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_n7hHRu_7EfGpucqbZuejYw" type="3001" element="_n7c11e_7EfGpucqbZuejYw">
+              <children xmi:type="notation:Node" xmi:id="_n7hHSe_7EfGpucqbZuejYw" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_n7hHSu_7EfGpucqbZuejYw" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_n7iVYO_7EfGpucqbZuejYw" type="3005" element="_n7c11u_7EfGpucqbZuejYw">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_n7iVYe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_n7iVYu_7EfGpucqbZuejYw"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_n7hHR-_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_n7hHSO_7EfGpucqbZuejYw" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_n7ggM-_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_n7ggNO_7EfGpucqbZuejYw" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_n7hHQO_7EfGpucqbZuejYw" type="3003" element="_n7c10e_7EfGpucqbZuejYw">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_n7hHQe_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_n7hHQu_7EfGpucqbZuejYw"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_n7f5Ie_7EfGpucqbZuejYw" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_n7f5Iu_7EfGpucqbZuejYw" x="1241" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_tlLIUPAEEfGT8K7ueful7Q" type="2002" element="_tk-UAPAEEfGT8K7ueful7Q">
+          <children xmi:type="notation:Node" xmi:id="_tlR2APAEEfGT8K7ueful7Q" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_tlR2AfAEEfGT8K7ueful7Q" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_tlTEIPAEEfGT8K7ueful7Q" type="3008" element="_tlIsFPAEEfGT8K7ueful7Q">
+              <children xmi:type="notation:Node" xmi:id="_tlTEI_AEEfGT8K7ueful7Q" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_tlTEJPAEEfGT8K7ueful7Q" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_tlTEJfAEEfGT8K7ueful7Q"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_tlTEJvAEEfGT8K7ueful7Q"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_tlTEIfAEEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tlTEIvAEEfGT8K7ueful7Q" y="30" width="1052" height="114"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_uOAp8PAEEfGT8K7ueful7Q" type="3008" element="_uN6jUPAEEfGT8K7ueful7Q">
+              <children xmi:type="notation:Node" xmi:id="_uOAp8_AEEfGT8K7ueful7Q" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_uOAp9PAEEfGT8K7ueful7Q" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_uOAp9fAEEfGT8K7ueful7Q"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_uOAp9vAEEfGT8K7ueful7Q"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_uOAp8fAEEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_uOAp8vAEEfGT8K7ueful7Q" y="144" width="1052" height="79"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_wFS7sPAEEfGT8K7ueful7Q" type="3008" element="_wFIjoPAEEfGT8K7ueful7Q">
+              <children xmi:type="notation:Node" xmi:id="_wFTiwPAEEfGT8K7ueful7Q" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_wFTiwfAEEfGT8K7ueful7Q" type="7002">
+                <styles xmi:type="notation:SortingStyle" xmi:id="_wFTiwvAEEfGT8K7ueful7Q"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_wFTiw_AEEfGT8K7ueful7Q"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_wFS7sfAEEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_wFS7svAEEfGT8K7ueful7Q" y="223" width="1052" height="156"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_tlR2AvAEEfGT8K7ueful7Q"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_tlR2A_AEEfGT8K7ueful7Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_tlLIUfAEEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_tlLIUvAEEfGT8K7ueful7Q" x="289" y="123" width="1052" height="379"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_qord0PALEfGT8K7ueful7Q" type="2001" element="_qoeCcPALEfGT8K7ueful7Q">
+          <children xmi:type="notation:Node" xmi:id="_qord0_ALEfGT8K7ueful7Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_qord1PALEfGT8K7ueful7Q" y="5"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_qosE4PALEfGT8K7ueful7Q" type="3001" element="_qogesPALEfGT8K7ueful7Q">
+            <children xmi:type="notation:Node" xmi:id="_qosE4_ALEfGT8K7ueful7Q" type="5001">
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_qosE5PALEfGT8K7ueful7Q" y="5"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_qosr8PALEfGT8K7ueful7Q" type="3003" element="_qogesfALEfGT8K7ueful7Q">
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_qosr8fALEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qosr8vALEfGT8K7ueful7Q"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_qosr8_ALEfGT8K7ueful7Q" type="3001" element="_qogesvALEfGT8K7ueful7Q">
+              <children xmi:type="notation:Node" xmi:id="_qotTAPALEfGT8K7ueful7Q" type="5001">
+                <layoutConstraint xmi:type="notation:Location" xmi:id="_qotTAfALEfGT8K7ueful7Q" x="-1"/>
+              </children>
+              <children xmi:type="notation:Node" xmi:id="_qozZoPALEfGT8K7ueful7Q" type="3005" element="_qoges_ALEfGT8K7ueful7Q">
+                <styles xmi:type="notation:ShapeStyle" xmi:id="_qozZofALEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+                <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qozZovALEfGT8K7ueful7Q"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_qosr9PALEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qosr9fALEfGT8K7ueful7Q" x="2" y="462" width="20" height="20"/>
+            </children>
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_qosE4fALEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qosE4vALEfGT8K7ueful7Q" y="32" width="10" height="462"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_qosE5fALEfGT8K7ueful7Q" type="3003" element="_qofQkPALEfGT8K7ueful7Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_qosE5vALEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qosE5_ALEfGT8K7ueful7Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_qord0fALEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qord0vALEfGT8K7ueful7Q" x="433" y="50" width="100" height="40"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_TyLVQvANEfGT8K7ueful7Q" type="2001" element="_TyJgNfANEfGT8K7ueful7Q">
+          <children xmi:type="notation:Node" xmi:id="_TyL8UPANEfGT8K7ueful7Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_TyL8UfANEfGT8K7ueful7Q" x="-1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_TyQNwPANEfGT8K7ueful7Q" type="3005" element="_TyKHIPANEfGT8K7ueful7Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_TyQNwfANEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TyQNwvANEfGT8K7ueful7Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_TyLVQ_ANEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TyLVRPANEfGT8K7ueful7Q" x="329" y="195" width="20" height="20"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_TyPmsPANEfGT8K7ueful7Q" type="2001" element="_TyKHIvANEfGT8K7ueful7Q">
+          <children xmi:type="notation:Node" xmi:id="_TyPms_ANEfGT8K7ueful7Q" type="5002">
+            <layoutConstraint xmi:type="notation:Location" xmi:id="_TyPmtPANEfGT8K7ueful7Q" x="-1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_TyQNw_ANEfGT8K7ueful7Q" type="3002" element="_TyKHI_ANEfGT8K7ueful7Q">
+            <styles xmi:type="notation:ShapeStyle" xmi:id="_TyQNxPANEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TyQNxfANEfGT8K7ueful7Q"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_TyPmsfANEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TyPmsvANEfGT8K7ueful7Q" x="264" y="200" width="10" height="10"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_qsoZcu_6EfGpucqbZuejYw"/>
+        <edges xmi:type="notation:Edge" xmi:id="_TyQNxvANEfGT8K7ueful7Q" type="4001" element="_TyKuMPANEfGT8K7ueful7Q" source="_TyPmsPANEfGT8K7ueful7Q" target="_ALGGIO_7EfGpucqbZuejYw">
+          <children xmi:type="notation:Node" xmi:id="_TyQNyvANEfGT8K7ueful7Q" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TyQNy_ANEfGT8K7ueful7Q" y="-10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_TyQNzPANEfGT8K7ueful7Q" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TyQNzfANEfGT8K7ueful7Q" y="10"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_TyQNzvANEfGT8K7ueful7Q" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TyQNz_ANEfGT8K7ueful7Q" y="10"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_TyQNx_ANEfGT8K7ueful7Q"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_TyQNyPANEfGT8K7ueful7Q" fontName=".AppleSystemUIFont"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_TyQNyfANEfGT8K7ueful7Q" points="[5, 0, 5, 90]$[289, 0, 289, 90]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_TyQ00PANEfGT8K7ueful7Q" id="(0.5,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_TyQ00fANEfGT8K7ueful7Q" id="(0.0,0.05353319057815846)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_qs4REO_6EfGpucqbZuejYw" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_qs4REe_6EfGpucqbZuejYw"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_qsyKcO_6EfGpucqbZuejYw" name="Interaction1">
+      <target xmi:type="uml:Interaction" href="student_sequence_diagram.uml#_qrUx4O_6EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Interaction" href="student_sequence_diagram.uml#_qrUx4O_6EfGpucqbZuejYw"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_qs1NwO_6EfGpucqbZuejYw" labelSize="9" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1" foregroundColor="255,255,255">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_Interaction']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InteractionContainerMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_Interaction']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_AK-KUO_7EfGpucqbZuejYw" name="ViewAvailability" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_AK544O_7EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_AK544O_7EfGpucqbZuejYw"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_ALMMwO_7EfGpucqbZuejYw" x="289" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_AK-xYe_7EfGpucqbZuejYw" incomingEdges="_TyKuMPANEfGT8K7ueful7Q" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_AK544O_7EfGpucqbZuejYw"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_AK544O_7EfGpucqbZuejYw"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_AK_Yce_7EfGpucqbZuejYw" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_AK544O_7EfGpucqbZuejYw"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_AK544O_7EfGpucqbZuejYw"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_AK_Ycu_7EfGpucqbZuejYw" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_AK_YcO_7EfGpucqbZuejYw" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_AK-KUe_7EfGpucqbZuejYw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_qoeCcPALEfGT8K7ueful7Q" name="BookingService" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_qoZJ8PALEfGT8K7ueful7Q"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_qoZJ8PALEfGT8K7ueful7Q"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_qo3EAPALEfGT8K7ueful7Q" x="433" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_qogesPALEfGT8K7ueful7Q" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_qoZJ8PALEfGT8K7ueful7Q"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_qoZJ8PALEfGT8K7ueful7Q"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_qogesvALEfGT8K7ueful7Q" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_qoZJ8PALEfGT8K7ueful7Q"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_qoZJ8PALEfGT8K7ueful7Q"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_qoges_ALEfGT8K7ueful7Q" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_qogesfALEfGT8K7ueful7Q" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_qofQkPALEfGT8K7ueful7Q" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_-W9PAO_6EfGpucqbZuejYw" name="BookFacility" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_-WcRoO_6EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_-WcRoO_6EfGpucqbZuejYw"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_-XL4gO_6EfGpucqbZuejYw" x="576" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-W-dIe_6EfGpucqbZuejYw" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_-WcRoO_6EfGpucqbZuejYw"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_-WcRoO_6EfGpucqbZuejYw"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_-W-dI-_6EfGpucqbZuejYw" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_-WcRoO_6EfGpucqbZuejYw"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_-WcRoO_6EfGpucqbZuejYw"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_-W-dJO_6EfGpucqbZuejYw" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_-W-dIu_6EfGpucqbZuejYw" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_-W92EO_6EfGpucqbZuejYw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_BmefAO_7EfGpucqbZuejYw" name="CheckPermission" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_Bmcp0O_7EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_Bmcp0O_7EfGpucqbZuejYw"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_BmvkwO_7EfGpucqbZuejYw" x="700" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_BmftIO_7EfGpucqbZuejYw" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_Bmcp0O_7EfGpucqbZuejYw"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_Bmcp0O_7EfGpucqbZuejYw"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_BmftIu_7EfGpucqbZuejYw" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_Bmcp0O_7EfGpucqbZuejYw"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_Bmcp0O_7EfGpucqbZuejYw"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_BmftI-_7EfGpucqbZuejYw" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_BmftIe_7EfGpucqbZuejYw" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_BmfGEO_7EfGpucqbZuejYw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_DIRB4O_7EfGpucqbZuejYw" name="BookingRepository" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_DILiUO_7EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_DILiUO_7EfGpucqbZuejYw"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_DIiHoO_7EfGpucqbZuejYw" x="828" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_DIS3EO_7EfGpucqbZuejYw" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_DILiUO_7EfGpucqbZuejYw"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_DILiUO_7EfGpucqbZuejYw"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_DITeIe_7EfGpucqbZuejYw" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_DILiUO_7EfGpucqbZuejYw"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_DILiUO_7EfGpucqbZuejYw"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_DITeIu_7EfGpucqbZuejYw" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_DITeIO_7EfGpucqbZuejYw" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_DISQAO_7EfGpucqbZuejYw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_kvrdYO_7EfGpucqbZuejYw" name="BookingPolicy" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_kvG1oO_7EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_kvG1oO_7EfGpucqbZuejYw"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_kwDQ0O_7EfGpucqbZuejYw" x="969" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_kvvu0O_7EfGpucqbZuejYw" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_kvG1oO_7EfGpucqbZuejYw"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_kvG1oO_7EfGpucqbZuejYw"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_kvvu0u_7EfGpucqbZuejYw" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_kvG1oO_7EfGpucqbZuejYw"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_kvG1oO_7EfGpucqbZuejYw"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_kvvu0-_7EfGpucqbZuejYw" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_kvvu0e_7EfGpucqbZuejYw" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_kvtSkO_7EfGpucqbZuejYw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_nWNawO_7EfGpucqbZuejYw" name="Slot" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_nWMMoO_7EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_nWMMoO_7EfGpucqbZuejYw"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_nWcEQO_7EfGpucqbZuejYw" x="1104" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_nWNaw-_7EfGpucqbZuejYw" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_nWMMoO_7EfGpucqbZuejYw"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_nWMMoO_7EfGpucqbZuejYw"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_nWNaxe_7EfGpucqbZuejYw" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_nWMMoO_7EfGpucqbZuejYw"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_nWMMoO_7EfGpucqbZuejYw"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_nWNaxu_7EfGpucqbZuejYw" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_nWNaxO_7EfGpucqbZuejYw" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_nWNawe_7EfGpucqbZuejYw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_n7c10O_7EfGpucqbZuejYw" name="SendNotification" width="10" height="4" resizeKind="NSEW">
+      <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_n7cOwO_7EfGpucqbZuejYw"/>
+      <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_n7cOwO_7EfGpucqbZuejYw"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_n7l_wO_7EfGpucqbZuejYw" x="1241" y="50" height="40" width="100"/>
+      <ownedBorderedNodes xmi:type="diagram:DNode" uid="_n7c10-_7EfGpucqbZuejYw" width="1" height="40" resizeKind="NSEW">
+        <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_n7cOwO_7EfGpucqbZuejYw"/>
+        <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_n7cOwO_7EfGpucqbZuejYw"/>
+        <ownedBorderedNodes xmi:type="diagram:DNode" uid="_n7c11e_7EfGpucqbZuejYw" width="2" height="2">
+          <target xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_n7cOwO_7EfGpucqbZuejYw"/>
+          <semanticElements xmi:type="uml:Lifeline" href="student_sequence_diagram.uml#_n7cOwO_7EfGpucqbZuejYw"/>
+          <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_n7c11u_7EfGpucqbZuejYw" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+            <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:EndOfLifeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@borderedNodeMappings[name='SD_ResizeAnchor']"/>
+        </ownedBorderedNodes>
+        <ownedStyle xmi:type="diagram:Square" uid="_n7c11O_7EfGpucqbZuejYw" labelSize="9" labelPosition="node" width="1" height="40" color="255,255,255">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ExecutionMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@borderedNodeMappings[name='SD_Lifeline_Execution']"/>
+      </ownedBorderedNodes>
+      <ownedStyle xmi:type="diagram:Square" uid="_n7c10e_7EfGpucqbZuejYw" labelSize="9" borderSize="1" borderSizeComputationExpression="1" labelPosition="node" width="10" height="4" color="255,255,255">
+        <description xmi:type="style:SquareDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:InstanceRoleMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_Lifeline']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_tk-UAPAEEfGT8K7ueful7Q" name="alt">
+      <target xmi:type="uml:CombinedFragment" href="student_sequence_diagram.uml#_tkvqgPAEEfGT8K7ueful7Q"/>
+      <semanticElements xmi:type="uml:CombinedFragment" href="student_sequence_diagram.uml#_tkvqgPAEEfGT8K7ueful7Q"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_tlAwQPAEEfGT8K7ueful7Q" x="289" y="123" height="379" width="1052"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_tk-7EPAEEfGT8K7ueful7Q" labelSize="9" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:CombinedFragmentMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_tlIsFPAEEfGT8K7ueful7Q" name="[request = ViewAvailability]">
+        <target xmi:type="uml:InteractionOperand" href="student_sequence_diagram.uml#_tk4NYPAEEfGT8K7ueful7Q"/>
+        <semanticElements xmi:type="uml:InteractionOperand" href="student_sequence_diagram.uml#_tk4NYPAEEfGT8K7ueful7Q"/>
+        <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_tli7wPAEEfGT8K7ueful7Q" x="289" y="153" height="114" width="1052"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_tlIsFfAEEfGT8K7ueful7Q" labelSize="9" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']/@subContainerMappings[name='SD_InteractionOperand']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:OperandMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']/@subContainerMappings[name='SD_InteractionOperand']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_uN6jUPAEEfGT8K7ueful7Q" name="[request = BookFacility]">
+        <target xmi:type="uml:InteractionOperand" href="student_sequence_diagram.uml#_uN5VMPAEEfGT8K7ueful7Q"/>
+        <semanticElements xmi:type="uml:InteractionOperand" href="student_sequence_diagram.uml#_uN5VMPAEEfGT8K7ueful7Q"/>
+        <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_uN7KYPAEEfGT8K7ueful7Q" x="289" y="267" height="79" width="1052"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_uN6jUfAEEfGT8K7ueful7Q" labelSize="9" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']/@subContainerMappings[name='SD_InteractionOperand']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:OperandMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']/@subContainerMappings[name='SD_InteractionOperand']"/>
+      </ownedDiagramElements>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_wFIjoPAEEfGT8K7ueful7Q" name="[CancelBooking]">
+        <target xmi:type="uml:InteractionOperand" href="student_sequence_diagram.uml#_wFDrIPAEEfGT8K7ueful7Q"/>
+        <semanticElements xmi:type="uml:InteractionOperand" href="student_sequence_diagram.uml#_wFDrIPAEEfGT8K7ueful7Q"/>
+        <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_wFJxwPAEEfGT8K7ueful7Q" x="289" y="346" height="156" width="1052"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_wFJKsPAEEfGT8K7ueful7Q" labelSize="9" labelAlignment="LEFT" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']/@subContainerMappings[name='SD_InteractionOperand']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:OperandMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@containerMappings[name='SD_CombinedFragment']/@subContainerMappings[name='SD_InteractionOperand']"/>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_TyJgNfANEfGT8K7ueful7Q" width="2" height="2">
+      <target xmi:type="ecore:EAnnotation" href="student_sequence_diagram.uml#_TyCyYPANEfGT8K7ueful7Q"/>
+      <semanticElements xmi:type="uml:Message" href="student_sequence_diagram.uml#_Tx7doPANEfGT8K7ueful7Q"/>
+      <ownedStyle xmi:type="diagram:WorkspaceImage" uid="_TyKHIPANEfGT8K7ueful7Q" labelSize="9" showIcon="false" workspacePath="/org.eclipse.papyrus.sirius.uml.diagram.sequence/icons/transparent_anchor.svg">
+        <description xmi:type="style:WorkspaceImageDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_ImplicitTimeElement']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ObservationPointMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_ImplicitTimeElement']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNode" uid="_TyKHIvANEfGT8K7ueful7Q" outgoingEdges="_TyKuMPANEfGT8K7ueful7Q" width="1" height="1">
+      <target xmi:type="uml:Message" href="student_sequence_diagram.uml#_Tx7doPANEfGT8K7ueful7Q"/>
+      <semanticElements xmi:type="uml:Message" href="student_sequence_diagram.uml#_Tx7doPANEfGT8K7ueful7Q"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_TyLVQfANEfGT8K7ueful7Q" x="264" y="200" height="10" width="10"/>
+      <ownedStyle xmi:type="diagram:Dot" uid="_TyKHI_ANEfGT8K7ueful7Q" labelSize="9" showIcon="false" strokeSizeComputationExpression="1" backgroundColor="0,0,0">
+        <description xmi:type="style:DotDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_LostMessageEnd']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_2:NodeMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@nodeMappings[name='SD_LostMessageEnd']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_TyKuMPANEfGT8K7ueful7Q" name="Message1" sourceNode="_TyKHIvANEfGT8K7ueful7Q" targetNode="_AK-xYe_7EfGpucqbZuejYw">
+      <target xmi:type="uml:Message" href="student_sequence_diagram.uml#_Tx7doPANEfGT8K7ueful7Q"/>
+      <semanticElements xmi:type="uml:Message" href="student_sequence_diagram.uml#_Tx7doPANEfGT8K7ueful7Q"/>
+      <graphicalFilters xmi:type="diagram:AbsoluteBoundsFilter" uid="_TyLVQPANEfGT8K7ueful7Q" y="205" height="0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_TyKuMfANEfGT8K7ueful7Q" strokeColor="0,0,0">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@edgeMappings[name='SD_Message']/@conditionnalStyles.1/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_TyKuMvANEfGT8K7ueful7Q" labelSize="9"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:BasicMessageMapping" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer/@edgeMappings[name='SD_Message']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:SequenceDiagramDescription" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_qsczQO_6EfGpucqbZuejYw"/>
+    <activatedLayers xmi:type="description_2:Layer" href="platform:/plugin/org.eclipse.papyrus.sirius.uml.diagram.sequence/description/papyrus_sequence.odesign#//@ownedViewpoints[name='SequenceDiagram']/@ownedRepresentations[name='SequenceDiagram']/@defaultLayer"/>
+    <target xmi:type="uml:Interaction" href="student_sequence_diagram.uml#_qrUx4O_6EfGpucqbZuejYw"/>
+  </sequence:SequenceDDiagram>
+</xmi:XMI>
