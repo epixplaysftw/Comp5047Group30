@@ -997,7 +997,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sYURLO7nEfGWr-RpHgEzNA"/>
         </children>
         <element xmi:type="uml:Interface" href="UnidormStudentArchitecture.uml#_sYP_sO7nEfGWr-RpHgEzNA"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sYTqEe7nEfGWr-RpHgEzNA" x="534" y="322" height="42"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_sYTqEe7nEfGWr-RpHgEzNA" x="494" y="335" height="42"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_suZ14O7nEfGWr-RpHgEzNA" type="Interface_ClassifierShape" fontName="Arial" fontHeight="15" bold="true">
         <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2d1Js-_FEfGWr-RpHgEzNA" source="PapyrusCSSForceValue">
