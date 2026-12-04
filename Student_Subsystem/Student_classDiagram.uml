@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_Z00bsO_iEfGpucqbZuejYw" name="Student_classDiagram">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_Z33IoO_iEfGpucqbZuejYw">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_nnsVsO_iEfGpucqbZuejYw" name="ViewAvailability"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_rThuQO_iEfGpucqbZuejYw" name="BookFacility"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_sk52kO_iEfGpucqbZuejYw" name="CheckPermission"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_umJ8oO_iEfGpucqbZuejYw" name="SendNotification"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_0c1cIO_iEfGpucqbZuejYw" name="BookingService">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_IedSMO_1EfGpucqbZuejYw" name="repository" visibility="private" type="_IGMBUO_jEfGpucqbZuejYw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_UfcX0O_1EfGpucqbZuejYw" name="policy" visibility="private" type="_-JY4oO_wEfGpucqbZuejYw"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_lCghgO_1EfGpucqbZuejYw" name="listFacilities">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_NW39MO_2EfGpucqbZuejYw" name="accessToken">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_RlddgO_2EfGpucqbZuejYw" name="Parameter1" type="_WKHUcO_2EfGpucqbZuejYw" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_neXf8O_1EfGpucqbZuejYw" name="getAvailability"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_srN_UO_1EfGpucqbZuejYw" name="bookSlot"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_vSnfYO_1EfGpucqbZuejYw" name="cancelBooking"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_2fvIAO_iEfGpucqbZuejYw" name="Facility">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_YcoqUO_uEfGpucqbZuejYw" name="facilityId">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_hkYR8O_uEfGpucqbZuejYw" name="name">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_lig7cO_uEfGpucqbZuejYw" name="hallId">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_q4W-wO_uEfGpucqbZuejYw" name="type" type="_uOoXAO_uEfGpucqbZuejYw"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_7ogiMO_uEfGpucqbZuejYw" name="getSlots">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="__yJ4IO_uEfGpucqbZuejYw" name="date">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_3863sO_iEfGpucqbZuejYw" name="Slot">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_CvLNcO_wEfGpucqbZuejYw" name="slotId">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_K42DQO_wEfGpucqbZuejYw" name="startTime">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_RfC7MO_wEfGpucqbZuejYw" name="endTime">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_ZpraUO_wEfGpucqbZuejYw" name="status" type="_e1hNEO_wEfGpucqbZuejYw"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_i6ZXwO_wEfGpucqbZuejYw" name="isFree">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_nf144O_wEfGpucqbZuejYw" name="Parameter1" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_sB1dYO_wEfGpucqbZuejYw" name="reserve">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_tlPw4O_wEfGpucqbZuejYw" name="Parameter1" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_yupToO_wEfGpucqbZuejYw" name="release"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_DlNwgO_jEfGpucqbZuejYw" name="Booking" visibility="public">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_bIK1wO_pEfGpucqbZuejYw" name="studentId" visibility="private" type="_OViQwO_pEfGpucqbZuejYw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_H_jmIO_pEfGpucqbZuejYw" name="bookingId" visibility="private" type="_OViQwO_pEfGpucqbZuejYw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_fyy8YO_qEfGpucqbZuejYw" name="studentId" visibility="private" type="_OViQwO_pEfGpucqbZuejYw"/>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_u0gBAO_qEfGpucqbZuejYw" name="HallId" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_5Xe3kO_qEfGpucqbZuejYw" name="createdAt" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_qYD1cO_rEfGpucqbZuejYw" name="status" visibility="private" type="_jB4SEO_rEfGpucqbZuejYw"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ywuwkO_rEfGpucqbZuejYw" name="cancel"/>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_roAk8O_sEfGpucqbZuejYw" name="isOwnedBy">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_2Ov6IO_sEfGpucqbZuejYw" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_Jced0O_uEfGpucqbZuejYw" name="Parameter1" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Class" xmi:id="_IGMBUO_jEfGpucqbZuejYw" name="BookingRepository">
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ubi00O_yEfGpucqbZuejYw" name="findFacilitiesByHall">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_xbmFcO_yEfGpucqbZuejYw" name="hallId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_sRNOwO_zEfGpucqbZuejYw" name="Parameter1" type="_2fvIAO_iEfGpucqbZuejYw" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_02wvUO_zEfGpucqbZuejYw" name="findSlots">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_6FzAAO_zEfGpucqbZuejYw" name="slotId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_CKTpAO_0EfGpucqbZuejYw" name="date">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/EcorePrimitiveTypes.library.uml#EDate"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_FuEqsO_0EfGpucqbZuejYw" name="Parameter1" type="_3863sO_iEfGpucqbZuejYw" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_KwmJYO_0EfGpucqbZuejYw" name="findSlot">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_N7RVoO_0EfGpucqbZuejYw" name="slotId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_VBo7YO_0EfGpucqbZuejYw" name="Parameter1" type="_3863sO_iEfGpucqbZuejYw" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_aX6cgO_0EfGpucqbZuejYw" name="findBooking">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_dEafAO_0EfGpucqbZuejYw" name="bookingId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_hILPYO_0EfGpucqbZuejYw" name="Parameter1" type="_DlNwgO_jEfGpucqbZuejYw" direction="return"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_ngv7AO_0EfGpucqbZuejYw" name="saveBooking">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_oz-dcO_0EfGpucqbZuejYw" name="bookingId" type="_DlNwgO_jEfGpucqbZuejYw"/>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_3KmkwO_0EfGpucqbZuejYw" name="countBookingsThisWeek">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_5wheIO_0EfGpucqbZuejYw" name="studentId">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_-Qb_AO_0EfGpucqbZuejYw" name="Parameter1" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_OViQwO_pEfGpucqbZuejYw" name="String"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_NoXW0O_rEfGpucqbZuejYw" name="PrimitiveType14"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_QkE6AO_rEfGpucqbZuejYw" name="PrimitiveType15"/>
+  <packagedElement xmi:type="uml:DataType" xmi:id="_Tkxq4O_rEfGpucqbZuejYw" name="DataType16"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_g6Dp8O_rEfGpucqbZuejYw" name="PrimitiveType17"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_jB4SEO_rEfGpucqbZuejYw" name="BookingStatus"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_uOoXAO_uEfGpucqbZuejYw" name="FacilityType"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_e1hNEO_wEfGpucqbZuejYw" name="SlotStatus"/>
+  <packagedElement xmi:type="uml:Class" xmi:id="_-JY4oO_wEfGpucqbZuejYw" name="BookingPolicy">
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_WNvpgO_xEfGpucqbZuejYw" name="weeklyQuota" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedAttribute xmi:type="uml:Property" xmi:id="_FrKLgO_yEfGpucqbZuejYw" name="cancelLimitMinutes" visibility="private">
+      <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+    </ownedAttribute>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_HcxvkO_xEfGpucqbZuejYw" name="withinQuota">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_LOMLsO_xEfGpucqbZuejYw" name="bookingsThisWeek">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_QaNkoO_xEfGpucqbZuejYw" name="" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+    <ownedOperation xmi:type="uml:Operation" xmi:id="_PLbA0O_yEfGpucqbZuejYw" name="cancellationAllowed">
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_YasMwO_yEfGpucqbZuejYw" name="userType">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#String"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_daxbcO_yEfGpucqbZuejYw" name="minutesBeforeSlot" visibility="public">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Integer"/>
+      </ownedParameter>
+      <ownedParameter xmi:type="uml:Parameter" xmi:id="_mbM6IO_yEfGpucqbZuejYw" name="Parameter1" direction="return">
+        <type xmi:type="uml:PrimitiveType" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#Boolean"/>
+      </ownedParameter>
+    </ownedOperation>
+  </packagedElement>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_K1zkEO_1EfGpucqbZuejYw" name="BookingRepository"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_OCtk8O_1EfGpucqbZuejYw" name="BookingPolicy"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_WKHUcO_2EfGpucqbZuejYw" name="List of Facility"/>
+  <packagedElement xmi:type="uml:PrimitiveType" xmi:id="_atGXcO_2EfGpucqbZuejYw" name="List of Slot"/>
+  <profileApplication xmi:type="uml:ProfileApplication" xmi:id="_CwspsO_rEfGpucqbZuejYw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_Cwspse_rEfGpucqbZuejYw" source="http://www.eclipse.org/uml2/2.0.0/UML">
+      <references xmi:type="ecore:EPackage" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#_Kv8EIKFXEeS_KNX0nfvIVQ"/>
+    </eAnnotations>
+    <appliedProfile xmi:type="uml:Profile" href="pathmap://PAPYRUS_ACTIONLANGUAGE_PROFILE/ActionLanguage-Profile.profile.uml#ActionLanguage"/>
+  </profileApplication>
+</uml:Model>
