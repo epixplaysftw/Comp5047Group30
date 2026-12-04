@@ -4,70 +4,157 @@
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
   <packagedElement xmi:type="uml:Component" xmi:id="_u172AO7aEfGWr-RpHgEzNA" name="UniDorm Student Subsystem">
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_9oET8O7iEfGWr-RpHgEzNA" name="Authenticate"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_O3OuoO7jEfGWr-RpHgEzNA" name="CheckPermission"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_HR3YYO7mEfGWr-RpHgEzNA" name="ManageProfile"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_G1wrMO7mEfGWr-RpHgEzNA" name="KeyAccess"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_EpbWgO7mEfGWr-RpHgEzNA" name="VisitorPass"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_E_rTUO7mEfGWr-RpHgEzNA" name="VerifiyVisitorPasss"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_FSEq4O7mEfGWr-RpHgEzNA" name="Amenity Request"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_FkOK0O7mEfGWr-RpHgEzNA" name="CreateTicket"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_EP3nAO7mEfGWr-RpHgEzNA" name="TrackTicket"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_qG8rcO7nEfGWr-RpHgEzNA" name="TicketFeedback"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_qyMA0O7nEfGWr-RpHgEzNA" name="ManageContract"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_rMwc8O7nEfGWr-RpHgEzNA" name="ClassifyFault"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_rn5g0O7nEfGWr-RpHgEzNA" name="MediaStorage"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_sAj4cO7nEfGWr-RpHgEzNA" name="ParcelPickup"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_sYP_sO7nEfGWr-RpHgEzNA" name="Parcel History"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_suWLgO7nEfGWr-RpHgEzNA" name="ParcelIntake"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_tJ-XkO7nEfGWr-RpHgEzNA" name="ViewAvailability"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_tc6hsO7nEfGWr-RpHgEzNA" name="BookFacility"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_uBxiQO7nEfGWr-RpHgEzNA" name="LaundryStatus"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_uY0wUO7nEfGWr-RpHgEzNA" name="LaundryCycle"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_LKhkoO7pEfGWr-RpHgEzNA" name="EmergencyAlerts"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_KhDJ0O7pEfGWr-RpHgEzNA" name="WardenChat"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_L5aq8O7pEfGWr-RpHgEzNA" name="MoveOut"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_NAJCcO7pEfGWr-RpHgEzNA" name="SendNotification"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_LczAYO7pEfGWr-RpHgEzNA" name="DepositAdjudication"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_GdOIAO7pEfGWr-RpHgEzNA" name="UtilityMetrics"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_MLD0kO7pEfGWr-RpHgEzNA" name="PaymentSchedule"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_J_lbgO7pEfGWr-RpHgEzNA" name="AskAssistant"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_MheJcO7pEfGWr-RpHgEzNA" name="MakePayment"/>
-    <nestedClassifier xmi:type="uml:Interface" xmi:id="_Kze9oO7pEfGWr-RpHgEzNA" name="MoveInInventory"/>
     <nestedClassifier xmi:type="uml:Interface" xmi:id="_s4tWgO7pEfGWr-RpHgEzNA" name="RecievePush"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_9oET8O7iEfGWr-RpHgEzNA" name="Authenticate"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_JHHF8O7qEfGWr-RpHgEzNA" name="LaundryMachineControl"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_GDkccO7qEfGWr-RpHgEzNA" name="SSOIdentityProvider"/>
+    <nestedClassifier xmi:type="uml:Interface" xmi:id="_O3OuoO7jEfGWr-RpHgEzNA" name="CheckPermission"/>
     <packagedElement xmi:type="uml:Component" xmi:id="_1dNsAO7aEfGWr-RpHgEzNA" name="Student Mobile App">
       <packagedElement xmi:type="uml:Component" xmi:id="_PiWMYO7cEfGWr-RpHgEzNA" name="Student App UI"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="__899gO7cEfGWr-RpHgEzNA" name="Authentication Client"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_zzi4IO7dEfGWr-RpHgEzNA" name="Media Capture"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_4Gc3wO7dEfGWr-RpHgEzNA" name="Key Store and Lock Communicator"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_KFAvEO7eEfGWr-RpHgEzNA" name="Notification Receiver"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_Mgy1AO7eEfGWr-RpHgEzNA" name="Location Monitor"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_O5MPwO7eEfGWr-RpHgEzNA" name="Offline Draft Queue"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_RyjCgO7eEfGWr-RpHgEzNA" name="D8 Payment Client"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="__899gO7cEfGWr-RpHgEzNA" name="Authentication Client">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_iPJZ8O-xEfGWr-RpHgEzNA" client="__899gO7cEfGWr-RpHgEzNA" supplier="_9oET8O7iEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_zzi4IO7dEfGWr-RpHgEzNA" name="Media Capture">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_kC5PgO-xEfGWr-RpHgEzNA" client="_zzi4IO7dEfGWr-RpHgEzNA" supplier="_rn5g0O7nEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_4Gc3wO7dEfGWr-RpHgEzNA" name="Key Store and Lock Communicator">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_lpUawO-xEfGWr-RpHgEzNA" client="_4Gc3wO7dEfGWr-RpHgEzNA" supplier="_G1wrMO7mEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_KFAvEO7eEfGWr-RpHgEzNA" name="Notification Receiver">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_vfHQsO7sEfGWr-RpHgEzNA" client="_KFAvEO7eEfGWr-RpHgEzNA" supplier="_s4tWgO7pEfGWr-RpHgEzNA" contract="_s4tWgO7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_Mgy1AO7eEfGWr-RpHgEzNA" name="Location Monitor">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_uai_0O-xEfGWr-RpHgEzNA" client="_Mgy1AO7eEfGWr-RpHgEzNA" supplier="_LKhkoO7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_O5MPwO7eEfGWr-RpHgEzNA" name="Offline Draft Queue">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_zQaikO-xEfGWr-RpHgEzNA" client="_O5MPwO7eEfGWr-RpHgEzNA" supplier="_FkOK0O7mEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_RyjCgO7eEfGWr-RpHgEzNA" name="D8 Payment Client">
+        <packagedElement xmi:type="uml:Usage" xmi:id="_0SVSkO-xEfGWr-RpHgEzNA" client="_RyjCgO7eEfGWr-RpHgEzNA" supplier="_MheJcO7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_4uP-8O7aEfGWr-RpHgEzNA" name="Student Cloud Services">
-      <packagedElement xmi:type="uml:Component" xmi:id="_ZITIEO7eEfGWr-RpHgEzNA" name="Authentication Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_ZjLtQO7eEfGWr-RpHgEzNA" name="Permission Checker"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_Z7KvcO7eEfGWr-RpHgEzNA" name="Profile Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_aVZNUO7eEfGWr-RpHgEzNA" name="Contract Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_awnwwO7eEfGWr-RpHgEzNA" name="Digital Key Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_bI9_UO7eEfGWr-RpHgEzNA" name="Visitor Pass Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_jBFLEO7eEfGWr-RpHgEzNA" name="Amenity Request Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_kHZ58O7eEfGWr-RpHgEzNA" name="Ticket Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_mvevcO7eEfGWr-RpHgEzNA" name="Fault Classifer"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_oS0xgO7eEfGWr-RpHgEzNA" name="Media Store"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_pBEXkO7eEfGWr-RpHgEzNA" name="Parcel Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_v5vfkO7eEfGWr-RpHgEzNA" name="Facility Booking Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="__PzDkO7eEfGWr-RpHgEzNA" name="Laundry Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="__t2RgO7eEfGWr-RpHgEzNA" name="Utility Metrics Service"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_AeY9oO7fEfGWr-RpHgEzNA" name="Assistant Service"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_A9xoUO7fEfGWr-RpHgEzNA" name="Messaging Service"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_BWMvYO7fEfGWr-RpHgEzNA" name="Emergency Broadcast Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_B5EL4O7fEfGWr-RpHgEzNA" name="Inventory Inspection Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_CQa78O7fEfGWr-RpHgEzNA" name="Deposit Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_Cp2voO7fEfGWr-RpHgEzNA" name="Billing Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_DB2Y4O7fEfGWr-RpHgEzNA" name="Payment Manager"/>
-      <packagedElement xmi:type="uml:Component" xmi:id="_DnNIsO7fEfGWr-RpHgEzNA" name="Notification Manager"/>
+      <nestedClassifier xmi:type="uml:Interface" xmi:id="_IdKxEO7qEfGWr-RpHgEzNA" name="PaymentGateway"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_ZITIEO7eEfGWr-RpHgEzNA" name="Authentication Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_39F0gO7qEfGWr-RpHgEzNA" client="_ZITIEO7eEfGWr-RpHgEzNA" supplier="_9oET8O7iEfGWr-RpHgEzNA" contract="_9oET8O7iEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_-4vigO-vEfGWr-RpHgEzNA" client="_ZITIEO7eEfGWr-RpHgEzNA" supplier="_GDkccO7qEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_ZjLtQO7eEfGWr-RpHgEzNA" name="Permission Checker">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_DJ3O8O7rEfGWr-RpHgEzNA" client="_ZjLtQO7eEfGWr-RpHgEzNA" supplier="_O3OuoO7jEfGWr-RpHgEzNA" contract="_O3OuoO7jEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_Z7KvcO7eEfGWr-RpHgEzNA" name="ProfileManager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_V3krQO7rEfGWr-RpHgEzNA" client="_Z7KvcO7eEfGWr-RpHgEzNA" supplier="_HR3YYO7mEfGWr-RpHgEzNA" contract="_HR3YYO7mEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_aVZNUO7eEfGWr-RpHgEzNA" name="Contract Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_X77IoO7rEfGWr-RpHgEzNA" client="_aVZNUO7eEfGWr-RpHgEzNA" supplier="_qyMA0O7nEfGWr-RpHgEzNA" contract="_qyMA0O7nEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_awnwwO7eEfGWr-RpHgEzNA" name="Digital Key Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ZBykgO7rEfGWr-RpHgEzNA" client="_awnwwO7eEfGWr-RpHgEzNA" supplier="_G1wrMO7mEfGWr-RpHgEzNA" contract="_G1wrMO7mEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_bI9_UO7eEfGWr-RpHgEzNA" name="Visitor Pass Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_bRGUsO7rEfGWr-RpHgEzNA" client="_bI9_UO7eEfGWr-RpHgEzNA" supplier="_EpbWgO7mEfGWr-RpHgEzNA" contract="_EpbWgO7mEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_jBFLEO7eEfGWr-RpHgEzNA" name="Amenity Request Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_dMg4gO7rEfGWr-RpHgEzNA" client="_jBFLEO7eEfGWr-RpHgEzNA" supplier="_FSEq4O7mEfGWr-RpHgEzNA" contract="_FSEq4O7mEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_C1E1MO-wEfGWr-RpHgEzNA" client="_jBFLEO7eEfGWr-RpHgEzNA" supplier="_HBxKEO7qEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_kHZ58O7eEfGWr-RpHgEzNA" name="Ticket Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_gYr5kO7rEfGWr-RpHgEzNA" client="_kHZ58O7eEfGWr-RpHgEzNA" supplier="_FkOK0O7mEfGWr-RpHgEzNA" contract="_FkOK0O7mEfGWr-RpHgEzNA"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_hMO2YO7rEfGWr-RpHgEzNA" client="_kHZ58O7eEfGWr-RpHgEzNA" supplier="_EP3nAO7mEfGWr-RpHgEzNA" contract="_EP3nAO7mEfGWr-RpHgEzNA"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_i4T9sO7rEfGWr-RpHgEzNA" client="_kHZ58O7eEfGWr-RpHgEzNA" supplier="_qG8rcO7nEfGWr-RpHgEzNA" contract="_qG8rcO7nEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_nJgQkO-wEfGWr-RpHgEzNA" client="_kHZ58O7eEfGWr-RpHgEzNA" supplier="_rMwc8O7nEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_2x7-AO-wEfGWr-RpHgEzNA" client="_kHZ58O7eEfGWr-RpHgEzNA" supplier="_rn5g0O7nEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_4HcYYO-wEfGWr-RpHgEzNA" client="_kHZ58O7eEfGWr-RpHgEzNA" supplier="_NAJCcO7pEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_-FrRYO-wEfGWr-RpHgEzNA" client="_kHZ58O7eEfGWr-RpHgEzNA" supplier="_O3OuoO7jEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_mvevcO7eEfGWr-RpHgEzNA" name="Fault Classifer">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_n5_u4O7rEfGWr-RpHgEzNA" client="_mvevcO7eEfGWr-RpHgEzNA" supplier="_rMwc8O7nEfGWr-RpHgEzNA" contract="_rMwc8O7nEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_oS0xgO7eEfGWr-RpHgEzNA" name="Media Store">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tExKoO7rEfGWr-RpHgEzNA" client="_oS0xgO7eEfGWr-RpHgEzNA" supplier="_rn5g0O7nEfGWr-RpHgEzNA" contract="_rn5g0O7nEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_pBEXkO7eEfGWr-RpHgEzNA" name="Parcel Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_xr8KEO7rEfGWr-RpHgEzNA" client="_pBEXkO7eEfGWr-RpHgEzNA" supplier="_sAj4cO7nEfGWr-RpHgEzNA" contract="_sAj4cO7nEfGWr-RpHgEzNA"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1MpQsO7rEfGWr-RpHgEzNA" client="_pBEXkO7eEfGWr-RpHgEzNA" supplier="_sYP_sO7nEfGWr-RpHgEzNA" contract="_sYP_sO7nEfGWr-RpHgEzNA"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_2ioMMO7rEfGWr-RpHgEzNA" client="_pBEXkO7eEfGWr-RpHgEzNA" supplier="_suWLgO7nEfGWr-RpHgEzNA" contract="_suWLgO7nEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="__PzDkO7eEfGWr-RpHgEzNA" name="Laundry Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_BrAO0O7sEfGWr-RpHgEzNA" client="__PzDkO7eEfGWr-RpHgEzNA" supplier="_uBxiQO7nEfGWr-RpHgEzNA" contract="_uBxiQO7nEfGWr-RpHgEzNA"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_C8HRYO7sEfGWr-RpHgEzNA" client="__PzDkO7eEfGWr-RpHgEzNA" supplier="_uY0wUO7nEfGWr-RpHgEzNA" contract="_uY0wUO7nEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_dgfH4O-wEfGWr-RpHgEzNA" client="__PzDkO7eEfGWr-RpHgEzNA" supplier="_JHHF8O7qEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="__t2RgO7eEfGWr-RpHgEzNA" name="Utility Metrics Service">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Wi_KUO7sEfGWr-RpHgEzNA" client="__t2RgO7eEfGWr-RpHgEzNA" supplier="_GdOIAO7pEfGWr-RpHgEzNA" contract="_GdOIAO7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_AeY9oO7fEfGWr-RpHgEzNA" name="Assistant Service">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_asad0O7sEfGWr-RpHgEzNA" client="_AeY9oO7fEfGWr-RpHgEzNA" supplier="_J_lbgO7pEfGWr-RpHgEzNA" contract="_J_lbgO7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_A9xoUO7fEfGWr-RpHgEzNA" name="Messaging Service">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_dKUDoO7sEfGWr-RpHgEzNA" client="_A9xoUO7fEfGWr-RpHgEzNA" supplier="_KhDJ0O7pEfGWr-RpHgEzNA" contract="_KhDJ0O7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_BWMvYO7fEfGWr-RpHgEzNA" name="Emergency Broadcast Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_y8TwUO7sEfGWr-RpHgEzNA" client="_BWMvYO7fEfGWr-RpHgEzNA" supplier="_LKhkoO7pEfGWr-RpHgEzNA" contract="_LKhkoO7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_B5EL4O7fEfGWr-RpHgEzNA" name="Inventory Inspection Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_gNvYYO7sEfGWr-RpHgEzNA" client="_B5EL4O7fEfGWr-RpHgEzNA" supplier="_Kze9oO7pEfGWr-RpHgEzNA" contract="_Kze9oO7pEfGWr-RpHgEzNA"/>
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_hwoHcO7sEfGWr-RpHgEzNA" client="_B5EL4O7fEfGWr-RpHgEzNA" supplier="_L5aq8O7pEfGWr-RpHgEzNA" contract="_L5aq8O7pEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_G2eOEO-wEfGWr-RpHgEzNA" client="_B5EL4O7fEfGWr-RpHgEzNA" supplier="_HV8qUO7qEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_CQa78O7fEfGWr-RpHgEzNA" name="Deposit Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_k2g6UO7sEfGWr-RpHgEzNA" client="_CQa78O7fEfGWr-RpHgEzNA" supplier="_LczAYO7pEfGWr-RpHgEzNA" contract="_LczAYO7pEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_VELp8O-wEfGWr-RpHgEzNA" client="_CQa78O7fEfGWr-RpHgEzNA" supplier="_Hss9cO7qEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_Cp2voO7fEfGWr-RpHgEzNA" name="Billing Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_nvggsO7sEfGWr-RpHgEzNA" client="_Cp2voO7fEfGWr-RpHgEzNA" supplier="_MLD0kO7pEfGWr-RpHgEzNA" contract="_MLD0kO7pEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_DB2Y4O7fEfGWr-RpHgEzNA" name="Payment Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_prxZEO7sEfGWr-RpHgEzNA" client="_DB2Y4O7fEfGWr-RpHgEzNA" supplier="_MheJcO7pEfGWr-RpHgEzNA" contract="_MheJcO7pEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_Y6U1EO-wEfGWr-RpHgEzNA" client="_DB2Y4O7fEfGWr-RpHgEzNA" supplier="_IdKxEO7qEfGWr-RpHgEzNA"/>
+      </packagedElement>
+      <packagedElement xmi:type="uml:Component" xmi:id="_DnNIsO7fEfGWr-RpHgEzNA" name="Notification Manager">
+        <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_r8JgQO7sEfGWr-RpHgEzNA" client="_DnNIsO7fEfGWr-RpHgEzNA" supplier="_NAJCcO7pEfGWr-RpHgEzNA" contract="_NAJCcO7pEfGWr-RpHgEzNA"/>
+        <packagedElement xmi:type="uml:Usage" xmi:id="_gEjnIO-wEfGWr-RpHgEzNA" client="_DnNIsO7fEfGWr-RpHgEzNA" supplier="_JW088O7qEfGWr-RpHgEzNA"/>
+      </packagedElement>
     </packagedElement>
   </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Gr95MO7qEfGWr-RpHgEzNA" name="TenancyRecords"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_H_R7MO7qEfGWr-RpHgEzNA" name="InvoiceRecords"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_JW088O7qEfGWr-RpHgEzNA" name="PushGateway"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Hss9cO7qEfGWr-RpHgEzNA" name="DepositRecords"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_HBxKEO7qEfGWr-RpHgEzNA" name="AmenityApproval"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_FSEq4O7mEfGWr-RpHgEzNA" name="Amenity Request"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_NAJCcO7pEfGWr-RpHgEzNA" name="SendNotification"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_HV8qUO7qEfGWr-RpHgEzNA" name="InspectionBooking"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Kze9oO7pEfGWr-RpHgEzNA" name="MoveInInventory"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_L5aq8O7pEfGWr-RpHgEzNA" name="MoveOut"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_KhDJ0O7pEfGWr-RpHgEzNA" name="WardenChat"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_qyMA0O7nEfGWr-RpHgEzNA" name="ManageContract"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_J_lbgO7pEfGWr-RpHgEzNA" name="AskAssistant"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_v5vfkO7eEfGWr-RpHgEzNA" name="Facility Booking Manager">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_-nSmMO7rEfGWr-RpHgEzNA" client="_v5vfkO7eEfGWr-RpHgEzNA" supplier="_tJ-XkO7nEfGWr-RpHgEzNA" contract="_tJ-XkO7nEfGWr-RpHgEzNA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="__wUq0O7rEfGWr-RpHgEzNA" client="_v5vfkO7eEfGWr-RpHgEzNA" supplier="_tc6hsO7nEfGWr-RpHgEzNA" contract="_tc6hsO7nEfGWr-RpHgEzNA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_KGuocO-xEfGWr-RpHgEzNA" client="_v5vfkO7eEfGWr-RpHgEzNA" supplier="_O3OuoO7jEfGWr-RpHgEzNA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_MShKkO-xEfGWr-RpHgEzNA" client="_v5vfkO7eEfGWr-RpHgEzNA" supplier="_NAJCcO7pEfGWr-RpHgEzNA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_tJ-XkO7nEfGWr-RpHgEzNA" name="ViewAvailability"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_tc6hsO7nEfGWr-RpHgEzNA" name="BookFacility"/>
 </uml:Model>
